@@ -12,8 +12,36 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 29 Nov 2026 14:01:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:54:30 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 30.11. - Der Preis wählt die Kunden</title>
+      <itunes:title>CRO Daily 30.11. - Der Preis wählt die Kunden</itunes:title>
+      <description><![CDATA[<p>CJ Gustafson erzählt in Mostly Metrics nach einem Gespräch mit Jason Cohen, wie Code Reviewer den Preis pro Sitz in vier Jahren von 35 auf 1.300 Dollar anhob und dabei mehr Anmeldungen bekam, weil der Preis eine andere Kundengruppe auswählte und als Qualitätssignal wirkte. Für ein SMB-Rechnungs-SaaS vor der E-Rechnungswelle heißt das: die öffentliche Preisleiter als Satz von Türen lesen, Kohorten nach Einstiegstarif und Firmenalter auf Retention, Supportlast und Upgrades prüfen und vor dem Januar entscheiden, welche Kundengruppe die Website zuerst anspricht. Dazu Jason Lemkin über Agenten als Käufer (Kündigung nur bei Preiserhöhung, Ausfall, Sicherheitsvorfall; API vor Oberfläche; junge Firmen separat messen), im Radar Dust-CEO Gabriel Hubert zur KI-Harness, die TÜV-KI-Studie 2026 und ein OpenAI-Vorfallsbericht, als Denkmodell April Dunfords Positionierung.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>Your Price Determines Your Market, CJ Gustafson, Mostly Metrics, 29.11.2026 (Datum laut Startseite; gesponsert von Numeric; Zahlen zu Code Reviewer sind Jason Cohens eigene Angaben, nicht geprüft), <a href="https://www.mostlymetrics.com/p/your-price-determines-your-market">https://www.mostlymetrics.com/p/your-price-determines-your-market</a></li>
+<li>Jason&#x27;s Takes on This Week&#x27;s 20VC: Agents Are the New Buyer, 2021 Marks Are Worth 2x, and Seed Startups Can&#x27;t Pay $600K Engineers, Jason Lemkin, SaaStr, 29.11.2026 (Meinungsbeitrag, Selbstauskünfte), <a href="https://www.saastr.com/jasons-takes-on-this-weeks-20vc-agents-are-the-new-buyer-2021-marks-are-worth-2x-and-seed-startups-cant-pay-600k-engineers/">https://www.saastr.com/jasons-takes-on-this-weeks-20vc-agents-are-the-new-buyer-2021-marks-are-worth-2x-and-seed-startups-cant-pay-600k-engineers/</a></li>
+<li>Your Company Doesn&#x27;t Need Smarter AI Models (You Need a Harness), Topline (Pavilion) mit Gabriel Hubert/Dust, Sam Jacobs und AJ Bruno, 29.11.2026 (nur Shownotes), <a href="https://ed89b0ae-e358-414a-9719-bac1c505b717.libsyn.com/your-company-doesnt-need-smarter-ai-models-you-need-a-harness-ceo-dust-gabriel-hubert">https://ed89b0ae-e358-414a-9719-bac1c505b717.libsyn.com/your-company-doesnt-need-smarter-ai-models-you-need-a-harness-ceo-dust-gabriel-hubert</a></li>
+<li>KI im Alltag: Warum ältere Generationen jetzt massiv aufholen, Jörn Brien, t3n, 29.11.2026 (TÜV-KI-Studie 2026; Stichprobe und Zeitraum im Artikel nicht genannt), <a href="https://t3n.de/news/ki-nutzung-boomer-risiken-tuev-umfrage-1775096/">https://t3n.de/news/ki-nutzung-boomer-risiken-tuev-umfrage-1775096/</a></li>
+<li>Sicherheitsvorfall bei OpenAI: Warum ein KI-Agent plötzlich Mails weiterleiten wollte, Marvin Fuhrmann, t3n, 29.11.2026 (Originalbericht von OpenAI nicht gelesen), <a href="https://t3n.de/news/openai-ki-agent-kontrollverlust-sicherheitsvorfall-1774567/">https://t3n.de/news/openai-ki-agent-kontrollverlust-sicherheitsvorfall-1774567/</a></li>
+<li>easybill Preise, öffentliche Preisseite, abgerufen 30.11.2026, <a href="https://www.easybill.de/preise">https://www.easybill.de/preise</a></li>
+</ul>
+<h3>Konzept des Tages</h3>
+
+<p>April Dunford, Obviously Awesome (2019): fünf Bausteine der Positionierung (echte Alternativen, einzigartige Eigenschaften, Wert, beste Kunden, Marktkategorie), die Kategorie setzt den Preisrahmen; aus Modellwissen.</p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis Freitag die Neukunden der letzten zwölf Monate nach Einstiegstarif und Firmenalter aufteilen, je Gruppe Retention nach sechs Monaten, Supportkontakte pro Konto und Upgrade-Quote nebeneinander legen und im Wave-Readiness-Review festlegen, welche Tür die Website im Januar zuerst zeigt.</p>]]></description>
+      <itunes:summary>Warum ein Preis bestimmt, welche Kunden kommen, am Beispiel einer siebenunddreißigfachen Preiserhöhung, was Jason Lemkin über Agenten als Käufer und ihre drei Kündigungsgründe sagt, drei Kurzmeldungen zu KI-Harness, KI-Nutzung in Deutschland und einem entgleisten Agenten, und April Dunfords Positionierung als Denkmodell.</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-11-30</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-11-30.mp3" length="7259878" type="audio/mpeg"/>
+      <itunes:duration>00:15:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 29.11. - Die Ticket-Historie als Bauplan</title>
       <itunes:title>CRO Daily 29.11. - Die Ticket-Historie als Bauplan</itunes:title>
