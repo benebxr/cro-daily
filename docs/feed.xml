@@ -12,8 +12,36 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 01 Dec 2026 23:37:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:53:58 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 02.12. - Die erste Seite für den Beirat</title>
+      <itunes:title>CRO Daily 02.12. - Die erste Seite für den Beirat</itunes:title>
+      <description><![CDATA[<p>Yue Zhao zeigt in Lenny&#x27;s Newsletter, wie man Bitten, spontane Antworten und Updates an Führungskräfte nach &quot;Be brief, be brilliant, be gone&quot; baut, mit den drei Update-Fragen Was hat sich geändert, Warum ist es wichtig, Was brauche ich; CJ Gustafson beschreibt in Mostly Metrics die Reihenfolge, in der er ein Jahresbudget dem Board vorlegt: Geschichte zuerst, Plan on a Page, quartalsweise P&amp;L, vier Kennzahlen gegen Plan, Headcount je Abteilung. Für ein SMB-Rechnungs-SaaS vor der E-Rechnungswelle heißt das: die erste Seite des Commercial Quarterly nach diesen drei Fragen schreiben, eine Bereitschaftszahl für Januar festlegen und vier Quartalskennzahlen, die ab jetzt jedes Quartal im selben Format kommen. Dazu Julian Mayer über Nachweise im Verkauf an größere Kunden (mit Tunguz&#x27; Prognose zur KI-Datenhoheit), im Radar Klickdaten für KI-Antworten in der Search Console, Googles Pläne für einen Suchagenten und Agenten-Warenkörbe am Black Friday, als Denkmodell die One Metric That Matters.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>Be brief. Be brilliant. Be gone., Yue Zhao (Gastbeitrag), Lenny&#x27;s Newsletter, 01.12.2026 (gelesen als Newsletter; Abschnitt mit den drei KI-Prompts hinter der Bezahlschranke, nicht verwendet; Zahlen aus Coaching-Beispielen), <a href="https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone">https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone</a></li>
+<li>How to Package Your Annual Budget for Board for Approval, CJ Gustafson, Mostly Metrics, 01.12.2026 (von Brex gesponsert; Vorlagen verlinkt, nicht geprüft), <a href="https://www.mostlymetrics.com/p/how-to-package-your-annual-budget-for-board-for-approval">https://www.mostlymetrics.com/p/how-to-package-your-annual-budget-for-board-for-approval</a></li>
+<li>Der nächste Großkunde fragt nach Nachweisen, Julian Mayer (osapiens), deutsche-startups.de, 01.12.2026 (Gastbeitrag ohne Studie; Autor verkauft Compliance-Software), <a href="https://www.deutsche-startups.de/2026/12/01/der-naechste-grosskunde-fragt-nach-nachweisen/">https://www.deutsche-startups.de/2026/12/01/der-naechste-grosskunde-fragt-nach-nachweisen/</a></li>
+<li>2027 Predictions, Tomasz Tunguz, tomtunguz.com, 01.12.2026 (Prognosen; Zahlen zu Agenten-Bestellungen am Black Friday aus den von Tunguz zitierten Quellen, nicht einzeln geprüft), <a href="https://tomtunguz.com/2027-predictions/">https://tomtunguz.com/2027-predictions/</a></li>
+<li>Darauf haben Webseitenbetreiber gewartet: Google ergänzt KI-Reports in der Search Console um Klickzahlen, Niklas Lewanczik / OnlineMarketing.de-Redaktion, t3n, 01.12.2026 (unbestätigt, anonyme Quelle via Search Engine Roundtable), <a href="https://t3n.de/news/darauf-haben-webseitenbetreiber-gewartet-google-ergaenzt-ki-reports-in-der-search-console-um-klickzahlen-1776362/">https://t3n.de/news/darauf-haben-webseitenbetreiber-gewartet-google-ergaenzt-ki-reports-in-der-search-console-um-klickzahlen-1776362/</a></li>
+<li>Google unter Druck: Die Suchmaschine soll offenbar zum persönlichen KI-Agenten werden, Noëlle Bölling, t3n, 01.12.2026 (nach Business Insider, internes Dokument), <a href="https://t3n.de/news/google-unter-druck-die-suchmaschine-soll-offenbar-zum-persoenlichen-ki-agenten-werden-1776260/">https://t3n.de/news/google-unter-druck-die-suchmaschine-soll-offenbar-zum-persoenlichen-ki-agenten-werden-1776260/</a></li>
+</ul>
+<h3>Konzept des Tages</h3>
+
+<p>Alistair Croll und Benjamin Yoskovitz, Lean Analytics (2013): One Metric That Matters, eine Kennzahl pro Phase mit Leitplanken darunter, gute Kennzahlen sind vergleichbar, verständlich, eine Quote und verhaltensändernd; aus Modellwissen.</p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis Freitag die erste Seite der Beiratsvorlage schreiben, mit drei Sätzen zu was sich geändert hat, warum es für Januar zählt und welche Entscheidung du brauchst, darunter die eine Bereitschaftszahl und die vier Quartalskennzahlen gegen Plan, und sie an jemanden außerhalb des Revenue-Bereichs zum Dreißig-Sekunden-Test geben.</p>]]></description>
+      <itunes:summary>Wie Yue Zhao in Lenny&#x27;s Newsletter Bitten, Antworten und Updates an Führungskräfte mit Be brief, be brilliant, be gone baut und wie CJ Gustafson in Mostly Metrics ein Jahresbudget für die Freigabe durch das Board verpackt, was Julian Mayer über Nachweise im Verkauf an größere Kunden schreibt, drei Kurzmeldungen zu Google und Agenten, und die One Metric That Matters als Denkmodell.</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-12-02</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-12-02.mp3" length="7488170" type="audio/mpeg"/>
+      <itunes:duration>00:15:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 01.12. - Die eigenen Wetten benoten</title>
       <itunes:title>CRO Daily 01.12. - Die eigenen Wetten benoten</itunes:title>
