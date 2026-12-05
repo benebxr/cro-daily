@@ -12,8 +12,34 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 04 Dec 2026 05:49:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:52:54 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 05.12. - Die Pipeline, die schon bezahlt ist</title>
+      <itunes:title>CRO Daily 05.12. - Die Pipeline, die schon bezahlt ist</itunes:title>
+      <description><![CDATA[<p>Maja Voje beschreibt im GTM Strategist mit Andy Cabasso, wie ClickUp mit einem täglichen Pipeline-Recovery-Workflow (positive Antwort ohne Termin, Nachfassen ohne Antwort) und einem Speed-to-Lead-Bericht gegen eine Zusage von 30 Arbeitsminuten die Quote von Lifecycle zu Sales Stage 0 um 25 Prozent verbessert hat, als Teil eines Maßnahmenpakets und ohne Kontrollgruppe; dazu Clays Test mit 6.346 Formularen, bei dem zwei Drittel der Firmen nie antworteten. Jason Lemkin zerlegt bei SaaStr drei Mails eines KI-SDR-Anbieters in acht prüfbare Fehler, von veralteten CRM-Daten über fehlende Bestandskunden-Unterdrückung bis zum Versand am Feiertag. Für ein SMB-Rechnungs-SaaS vor der E-Rechnungswelle heißt das: Antwortlücken im November zählen, eine Antwortzeit-Zusage mit Kapazitätsrechnung nach Erlang C festlegen und die eigenen Lifecycle-Mails vor dem Januar gegen Lemkins Liste prüfen; im Radar HubSpots zurückgenommene Neupositionierung und Salesforces Kursrutsch trotz übertroffener Erwartungen.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>The Cheapest Pipeline Is the One You Already Paid For, Maja Voje mit Andy Cabasso (ClickUp), GTM Strategist, 04.12.2026 (Volltext per Mail gelesen; gesponsert u. a. von Viktor, Clay, HubSpot for Startups; ClickUp-Zahlen Selbstauskunft, 25-Prozent-Effekt aus mehreren Maßnahmen, Vorher-Nachher ohne Kontrollgruppe), <a href="https://knowledge.gtmstrategist.com/p/clickup-pipeline-recovery-speed-to-lead">https://knowledge.gtmstrategist.com/p/clickup-pipeline-recovery-speed-to-lead</a></li>
+<li>We asked 6,346 companies for a demo. Most never wrote back (Speed-to-Lead-Experiment), Clay Team mit Alex Lindahl, Clay Blog, 22.09.2026 (Blogbeitrag gelesen, Gesamtbericht nicht; einheitliche Absenderidentität, Mensch/Automat per KI klassifiziert), <a href="https://www.clay.com/blog/claygent-experiment-speed-to-lead">https://www.clay.com/blog/claygent-experiment-speed-to-lead</a></li>
+<li>An AI SDR Vendor Sent Me 3 AI SDR Emails in 6 Days. Here Are 8 Things Wrong With Them., Jason Lemkin, SaaStr, 04.12.2026 (Volltext; Anbieter nicht genannt, Stichprobe von drei Mails), <a href="https://www.saastr.com/an-ai-sdr-vendor-sent-me-3-ai-sdr-emails-in-6-days-here-are-8-things-wrong-with-them/">https://www.saastr.com/an-ai-sdr-vendor-sent-me-3-ai-sdr-emails-in-6-days-here-are-8-things-wrong-with-them/</a></li>
+<li>Salesforce&#x27;s 10% drop, the death of the Clay table, and ZoomInfo&#x27;s biggest bet, Brendan Short, The Signal, 04.12.2026 (Wochen-Roundup; HubSpot-Neupositionierung und Salesforce-Kursrückgang nur nach Shorts Darstellung, verlinkte Originalbeiträge nicht gelesen), <a href="https://www.thesignal.club/p/salesforces-10-drop-the-death-of">https://www.thesignal.club/p/salesforces-10-drop-the-death-of</a></li>
+</ul>
+<h3>Konzept des Tages</h3>
+
+<p>Erlang C (Agner Krarup Erlang, Warteschlangenmodell für Telefonvermittlung, frühes 20. Jahrhundert): Wartewahrscheinlichkeit und Wartezeit aus Eingang pro Stunde, Bearbeitungszeit und Zahl der Bearbeiter, nichtlinearer Anstieg nahe Vollauslastung; aus Modellwissen.</p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis Mittwoch aus dem November zählen, wie viele positive Antworten ohne gebuchten Termin geblieben sind und wie viele Anfragen länger als dreißig Arbeitsminuten gewartet haben, daraus eine Antwortzeit-Zusage für Januar ableiten und ab Donnerstag einen täglichen, regelbasierten Bericht dazu starten.</p>]]></description>
+      <itunes:summary>Wie ClickUp mit einem täglichen Recovery-Workflow und einer Speed-to-Lead-Anzeige ein Viertel mehr Leads in Opportunities verwandelt, was Clays Test mit sechstausend Formularen über Antwortlücken zeigt, welche acht Fehler Jason Lemkin in den Mails eines KI-SDR-Anbieters findet, zwei Kurzmeldungen zu HubSpot und Salesforce, und Erlang C als Rechenmodell für Antwortzeiten.</itunes:summary>
+      <pubDate>Sat, 05 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-12-05</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-12-05.mp3" length="7731630" type="audio/mpeg"/>
+      <itunes:duration>00:16:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 04.12. - Das KI-Budget nach den Besten planen</title>
       <itunes:title>CRO Daily 04.12. - Das KI-Budget nach den Besten planen</itunes:title>
