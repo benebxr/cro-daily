@@ -12,8 +12,36 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 05 Dec 2026 14:06:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:53:25 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 06.12. - Der Revenue-Stack als Produkt</title>
+      <itunes:title>CRO Daily 06.12. - Der Revenue-Stack als Produkt</itunes:title>
+      <description><![CDATA[<p>Kyle Norton fasst eine Live-Show von The Signal zusammen, in der Ramp und Hatch zeigen, wie KI im Vertriebsalltag ankommt: Chat ist die falsche Oberfläche, RevOps soll wie ein Produktteam arbeiten, ein Reifegradmodell von 0 bis 4 regelt, wann freies Bauen sinnvoll ist, und Ramps schlichte Retool-App erreichte 90 Prozent Adoption, ein interner Sequencer senkte die Mailzeit von zwei Stunden auf 30 Minuten (Angaben aus der Show, ohne Kontrollgruppe). Jason Lemkin beschreibt bei SaaStr, wie Agenten um Preisgrenzen herumarbeiten, deutet HubSpots sinkende Netto-Neukunden als frühes Signal und schlägt einen Preistest mit synthetischer Grenze vor. Für ein SMB-Rechnungs-SaaS vor der E-Rechnungswelle heißt das: einen Engpass mit Ausgangszahl wählen und mit der kleinsten Version angehen, Schreibrechte von Agenten protokollieren und Tarifgrenzen aus Sicht eines Agenten prüfen; im Radar ein Kostenregister für Agenten, OECD-Zahlen zu KI und Jobs in Deutschland und der neue Stand der BMF-FAQ zur E-Rechnung.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>Chat is a terrible place to run a sales rep&#x27;s day, Kyle Norton, The Revenue Leadership Podcast (Newsletter), 20.11.2026 (Volltext gelesen; schriftlicher Recap der The Signal Live Show mit Parth Gujare/Ramp und Tim Geisenheimer/Hatch, Ramp-Angaben aus zweiter Hand, ohne Kontrollgruppe; empfohlen im Signal-Roundup vom 04.12.), <a href="https://www.therevenueleadershippodcast.com/p/chat-is-a-terrible-place-to-run-a">https://www.therevenueleadershippodcast.com/p/chat-is-a-terrible-place-to-run-a</a></li>
+<li>Salesforce&#x27;s 10% drop, the death of the Clay table, and ZoomInfo&#x27;s biggest bet, Brendan Short, The Signal, 04.12.2026 (Wochen-Roundup, Fundstelle für Nortons Beitrag), <a href="https://www.thesignal.club/p/salesforces-10-drop-the-death-of">https://www.thesignal.club/p/salesforces-10-drop-the-death-of</a></li>
+<li>We Built Our Own Outbound Tool in a Weekend, Our Agents Picked a Vendor We&#x27;d Never Heard Of, and They Closed a Sponsorship (The Agents #019), Jason Lemkin, SaaStr-Newsletter, 04.12.2026 (Volltext per Mail; HubSpot-Zahlen nach Lemkins Darstellung, nicht am HubSpot-Bericht geprüft; Anbieterwahl-Teil lief am 03.12. im Radar), <a href="https://cloud.substack.com/p/we-built-our-own-outbound-tool-in">https://cloud.substack.com/p/we-built-our-own-outbound-tool-in</a></li>
+<li>SaaStr AI App of the Week: Avature Cortex Runs Your Recruiting Agents. And Shows IT What Each One Actually Costs, Jason Lemkin, SaaStr, 05.12.2026, <a href="https://www.saastr.com/saastr-ai-app-of-the-week-avature-cortex-runs-your-recruiting-agents-and-shows-it-what-each-one-actually-costs/">https://www.saastr.com/saastr-ai-app-of-the-week-avature-cortex-runs-your-recruiting-agents-and-shows-it-what-each-one-actually-costs/</a></li>
+<li>Laut OECD-Umfrage: Unternehmen, die KI nutzen, schaffen häufiger neue Arbeitsplätze als sie abbauen, Noëlle Bölling, t3n, 05.12.2026 (Stichprobe und Zeitraum der OECD-Erhebung im Artikel nicht genannt), <a href="https://t3n.de/news/laut-oecd-umfrage-unternehmen-die-ki-nutzen-schaffen-haeufiger-neue-arbeitsplaetze-als-sie-abbauen-1777148/">https://t3n.de/news/laut-oecd-umfrage-unternehmen-die-ki-nutzen-schaffen-haeufiger-neue-arbeitsplaetze-als-sie-abbauen-1777148/</a></li>
+<li>FAQ E-Rechnung, Bundesministerium der Finanzen, Stand 30.11.2026 (keine neue Regel gegenüber BMF-Schreiben vom 15.10.2026 erkennbar), <a href="https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html">https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html</a></li>
+</ul>
+<h3>Konzept des Tages</h3>
+
+<p>Rob Fitzpatrick, The Mom Test (2013): Gespräche über das Leben des Gegenübers statt über die eigene Idee, konkrete vergangene Situationen statt Meinungen, Komplimente und hypothetische Zusagen als schlechte Daten, Verpflichtungen (Zeit, Ruf, Geld) als gute Daten; angewandt auf interne Nutzer des Revenue-Stacks; aus Modellwissen.</p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis Freitag drei Menschen aus Vertrieb, Onboarding und Support je zwanzig Minuten nach dem Mom Test über ihren gestrigen Arbeitstag befragen, den häufigsten Zeitfresser wählen, seine Ausgangszahl messen und die kleinste Version festlegen, die diese Zahl bis Mitte Januar um zehn Prozent bewegt.</p>]]></description>
+      <itunes:summary>Warum Kyle Norton Chat für die falsche Oberfläche im Vertriebsalltag hält, wie Ramp mit einer schlichten Retool-App auf neunzig Prozent Adoption kam und die Mailzeit von zwei Stunden auf dreißig Minuten senkte, was Jason Lemkin über Agenten lernt, die um Preisgrenzen herumarbeiten, drei Kurzmeldungen, und der Mom Test für Gespräche mit den eigenen Vertrieblern.</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-12-06</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-12-06.mp3" length="7518504" type="audio/mpeg"/>
+      <itunes:duration>00:15:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 05.12. - Die Pipeline, die schon bezahlt ist</title>
       <itunes:title>CRO Daily 05.12. - Die Pipeline, die schon bezahlt ist</itunes:title>
