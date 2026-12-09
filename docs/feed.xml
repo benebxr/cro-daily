@@ -12,8 +12,35 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 08 Dec 2026 16:26:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:52:40 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 09.12. - Erst die Messlücke beziffern</title>
+      <itunes:title>CRO Daily 09.12. - Erst die Messlücke beziffern</itunes:title>
+      <description><![CDATA[<p>Ilja Zonov zeigt bei t3n, wie man die Lücke zwischen Shop-Bestellungen und den Conversions von Google Analytics, Google Ads und Meta Zeile für Zeile über die Bestellnummer beziffert, Scheinverluste aus Zeitversatz, Attributionsfenstern und modellierten Werten herausrechnet und den echten Verlust nach Gerät Safari oder Consent zuordnet, bevor in serverseitiges Tracking investiert wird. Johnathan und Melissa Nightingale (Raw Signal Group) liefern in Lenny&#x27;s Newsletter mit dem Management Prism einen Selbsttest aus neun Sätzen für Führungskräfte, im Schnitt erreichen Teilnehmende zwei bis drei klare Ja (frei lesbar sind nur die Sätze eins bis vier, der Rest liegt hinter der Bezahlschranke). Für ein SMB-Rechnungs-SaaS vor der E-Rechnungswelle heißt das: die Kanalzahlen über die Konto-ID gegen echte Zahlungen abgleichen, bevor im Januar Budget verschoben wird, und Teamleads vor der Lastspitze den Prism-Test als Selbsteinschätzung machen lassen.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>Tracking-Verlust? So machst du Daten dennoch messbar, Ilja Zonov (Farvero), t3n, 08.12.2026 (Volltext; etracker-, eyeo-, Meta- und Google-Zahlen sind Angaben dieser Anbieter), <a href="https://t3n.de/news/tracking-verlust-so-machst-du-daten-dennoch-messbar-1777303/">https://t3n.de/news/tracking-verlust-so-machst-du-daten-dennoch-messbar-1777303/</a></li>
+<li>The management training you never got, Johnathan und Melissa Nightingale, Lenny&#x27;s Newsletter, 08.12.2026 (frei lesbarer Teil bis Satz vier gelesen, Abschnitte fünf bis neun hinter Bezahlschranke), <a href="https://www.lennysnewsletter.com/p/the-management-training-you-never">https://www.lennysnewsletter.com/p/the-management-training-you-never</a></li>
+<li>Genesys Hits $3B in Cloud ARR, and $500M+ in AI ARR Still Didn&#x27;t Stop Growth Slowing From 35% to 25%, Jason Lemkin, SaaStr, 08.12.2026, <a href="https://www.saastr.com/genesys-hits-3b-in-cloud-arr-and-500m-in-ai-arr-still-didnt-stop-growth-slowing-from-35-to-25/">https://www.saastr.com/genesys-hits-3b-in-cloud-arr-and-500m-in-ai-arr-still-didnt-stop-growth-slowing-from-35-to-25/</a></li>
+<li>The Incredibly Shrinking Headcount: Microsoft, Meta, Cloudflare and More, Jason Lemkin, SaaStr, 08.12.2026, <a href="https://www.saastr.com/the-incredibly-shrinking-headcount-microsoft-meta-cloudflare-and-more/">https://www.saastr.com/the-incredibly-shrinking-headcount-microsoft-meta-cloudflare-and-more/</a></li>
+<li>The Neapolitan AI Harness: Three Flavors for Optimum Performance, Tomasz Tunguz, tomtunguz.com, 08.12.2026, <a href="https://tomtunguz.com/the-three-models-every-ai-harness-needs/">https://tomtunguz.com/the-three-models-every-ai-harness-needs/</a></li>
+</ul>
+<h3>Konzept des Tages</h3>
+
+<p>Douglas W. Hubbard, How to Measure Anything (2007): Messen als Verringerung von Unsicherheit, Wert der Information und Messinversion, Regel der Fünf, kalibrierte Schätzungen; aus Modellwissen.</p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis Freitag alle zahlenden Neukunden aus dem November Konto für Konto mit den Conversions abgleichen, die Google Ads, Meta und Analytics gemeldet haben, die Differenz in Zeitversatz, modellierte Werte und echten Verlust nach Gerät aufteilen und das Ergebnis als eigene Spalte neben jede Kanalzeile im Januar-Budget schreiben.</p>]]></description>
+      <itunes:summary>Ilja Zonov zeigt bei t3n, wie man den Tracking-Verlust Bestellung für Bestellung beziffert, die Nightingales liefern mit dem Management Prism einen Selbsttest für Führungskräfte, und beides läuft auf eine Frage hinaus, die vor dem Januar-Budget beantwortet sein sollte.</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-12-09</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-12-09.mp3" length="7938408" type="audio/mpeg"/>
+      <itunes:duration>00:16:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 08.12. - Aus welchem Budget zahlt der Kunde</title>
       <itunes:title>CRO Daily 08.12. - Aus welchem Budget zahlt der Kunde</itunes:title>
@@ -1551,29 +1578,6 @@
       <guid isPermaLink="false">cro-daily-2026-09-09</guid>
       <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-09-09.mp3" length="7740489" type="audio/mpeg"/>
       <itunes:duration>00:16:07</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>CRO Daily 07.09. (2) - Activation-Lücke, Claudeforce, Monetizing Innovation</title>
-      <itunes:title>CRO Daily 07.09. (2) - Activation-Lücke, Claudeforce, Monetizing Innovation</itunes:title>
-      <description><![CDATA[<p>Zweite Folge zu Tag 1. Hauptstück: der Onboarding-Benchmark 2026 von Perspective AI (Anbieter-Report, entsprechend eingeordnet): Activation-Mediane und Top-Quartile nach Branche, Zeit bis zum Wert nach Kontogröße, die fünf Muster der besten Programme und die Instrumentierungsliste. Zweites Stück: Brendan (The Signal) über Claudeforce und die vier Lehren, warum die Arbeit ins LLM wandert und das System der Wahrheit dabei wichtiger wird. Konzept: Monetizing Innovation.</p>
-
-<h3>Quellen</h3>
-<ul><li>The 2026 Customer Onboarding Benchmark Report: Activation Rates by Industry. Perspective AI, 11.05.2026. Anbieter-Report. <a href="https://getperspective.ai/blog/2026-customer-onboarding-benchmark-activation-rates-by-industry">https://getperspective.ai/blog/2026-customer-onboarding-benchmark-activation-rates-by-industry</a></li>
-<li>What everyone is missing about &quot;Claudeforce&quot;. Brendan, The Signal, 04.09.2026. <a href="https://www.thesignal.club/p/claudeforce">https://www.thesignal.club/p/claudeforce</a></li>
-<li>The 2026 free-to-paid conversion report. Kyle Poyar mit ChartMogul und ProductLed, Growth Unhinged, 04.02.2026. <a href="https://www.growthunhinged.com/p/free-to-paid-conversion-report">https://www.growthunhinged.com/p/free-to-paid-conversion-report</a></li>
-<li>Can you get to $100M with five people? Jared, GTM Engineer School, 04.09.2026 (Live-Sessions 08.-10.09., 8am PT). <a href="https://gtmengineerschool.substack.com/p/can-you-get-to-100m-with-five-people">https://gtmengineerschool.substack.com/p/can-you-get-to-100m-with-five-people</a></li>
-</ul>
-<h3>Konzept des Tages</h3>
-<p>Monetizing Innovation. Madhavan Ramanujam und Georg Tacke (Simon-Kucher), 2016. Zahlungsbereitschaft vor dem Bauen erheben; vier Arten des Scheiterns: Feature Shock, Minivation, Hidden Gem, Undead; Segmentierung nach WTP, Bündelung mit Leader/Filler/Killer, Preismodell vor Preispunkt.</p>
-
-<h3>Der eine Move</h3>
-<p>Den Datenrequests dieser Woche eine Zeile hinzufügen: Onboarding-Funnel vom Signup bis zur ersten versendeten Rechnung, nach Signup-Quelle, mit Zeit bis zum Wertereignis.</p>]]></description>
-      <itunes:summary>Was der Onboarding-Benchmark 2026 über die Lücke zwischen Median und Top-Quartil sagt, warum die Arbeit ins LLM wandert und das CRM trotzdem wichtiger wird, und wie Zahlungsbereitschaft vor dem Produkt kommt.</itunes:summary>
-      <pubDate>Mon, 07 Sep 2026 06:00:00 +0000</pubDate>
-      <guid isPermaLink="false">cro-daily-2026-09-07-2</guid>
-      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-09-07-2.mp3" length="6584837" type="audio/mpeg"/>
-      <itunes:duration>00:13:43</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
