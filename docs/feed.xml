@@ -12,8 +12,36 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 13 Dec 2026 19:48:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:43:42 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 14.12. - Der Wechselkurs zwischen Wachstum und Marge</title>
+      <itunes:title>CRO Daily 14.12. - Der Wechselkurs zwischen Wachstum und Marge</itunes:title>
+      <description><![CDATA[<p>CJ Gustafson zeigt in Mostly Metrics mit Daten von Meritech Capital, dass der Markt einen Prozentpunkt Umsatzwachstum derzeit etwa fünfmal so hoch gewichtet wie einen Prozentpunkt Free-Cashflow-Marge, dass Firmen mit gleichem Rule-of-40-Wert zwischen 4,2x und 11,2x ARR bewertet werden und dass Reinvestition nur mit belegbarer Rendite Sinn ergibt (Methode hinter dem Faktor 5 im Artikel nicht offengelegt). Vercels Jahresbericht zum AI Gateway zeigt, wie schnell Teams Modelle wechseln (64 Prozent nach zwölf Monaten bei einem anderen Lab, Open Weight von 7 auf 62 Prozent der Tokens) und dass Agenten pro Stunde 3,3-mal so viel kosten wie Chat-Apps; das dauerhafte Asset ist die eigene Fallsammlung (Anbieterbericht, Listenpreise). Für ein SMB-Rechnungs-SaaS vor der E-Rechnungswelle heißt das: jeden großen GTM-Budgetposten 2027 mit Wachstumspunkten, Margenpunkten, Beleg und Zeit bis zur Wirkung vor den Beirat bringen.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>Growth Is Worth 5x Profits, CJ Gustafson, Mostly Metrics, laut Startseite 13.12.2026 (Datenstand 05.11.2026, Daten von Meritech Capital/Alex Clayton; Sponsor Tabs, Datenpartner Koyfin), <a href="https://www.mostlymetrics.com/p/growth-is-worth-5x-profits-9ca4">https://www.mostlymetrics.com/p/growth-is-worth-5x-profits-9ca4</a></li>
+<li>The State of Production AI in 2026, Amelia Charles und Eric Dodds, Vercel, 09.12.2026 (Daten des Vercel AI Gateway, 01.12.2025 bis 30.11.2026, Ausgaben zu Listenpreisen geschätzt), <a href="https://vercel.com/blog/the-state-of-production-ai-in-2026">https://vercel.com/blog/the-state-of-production-ai-in-2026</a></li>
+<li>Open-weight models took 62% of AI traffic, The Neuron, 13.12.2026 (Zusammenfassung des Vercel-Berichts, Ramp-Einordnung aus zweiter Hand), <a href="https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic">https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic</a></li>
+<li>Voice AI Is Coming For Us All (It&#x27;s Complicated), Olivier Pailhès (Aircall) mit Sam Jacobs und AJ Bruno, Topline Podcast (Pavilion), 13.12.2026 (nur Shownotes ausgewertet), <a href="https://ed89b0ae-e358-414a-9719-bac1c505b717.libsyn.com/voice-ai-is-coming-for-us-all-its-complicated-ceo-aircall-olivier-pailhs">https://ed89b0ae-e358-414a-9719-bac1c505b717.libsyn.com/voice-ai-is-coming-for-us-all-its-complicated-ceo-aircall-olivier-pailhs</a></li>
+<li>Jason&#x27;s Takes on This Week&#x27;s 20VC: Painless Model Swaps, Flat Renewals, and the 5% Who Build the Agents, Jason Lemkin, SaaStr, 13.12.2026, <a href="https://www.saastr.com/jasons-takes-on-this-weeks-20vc-painless-model-swaps-flat-renewals-and-the-5-who-build-the-agents/">https://www.saastr.com/jasons-takes-on-this-weeks-20vc-painless-model-swaps-flat-renewals-and-the-5-who-build-the-agents/</a></li>
+<li>U.S. IPOs Hit a Record $230 Billion in 2026. Two Companies Raised 68% of It. The Number of IPOs Is Down 36%., Jason Lemkin, SaaStr, 13.12.2026, <a href="https://www.saastr.com/u-s-ipos-hit-a-record-230-billion-in-2026-two-companies-raised-68-of-it-the-number-of-ipos-is-down-36/">https://www.saastr.com/u-s-ipos-hit-a-record-230-billion-in-2026-two-companies-raised-68-of-it-the-number-of-ipos-is-down-36/</a></li>
+</ul>
+<h3>Konzept des Tages</h3>
+
+<p>Alfred Rappaport und Michael J. Mauboussin, Expectations Investing: Preise rückwärts lesen (eingepreiste Erwartungen an Wachstum, Marge, Investitionsrate), Werttreiber von Wertauslösern trennen, auf den Treiber mit der größten Wirkung fokussieren; Wert entsteht nur durch Übertreffen der eingepreisten Erwartung. Aus Modellwissen.</p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis Freitag für die drei größten GTM-Budgetposten 2027 je eine Zeile mit Wachstumspunkten, Margenpunkten, Beleg und Zeit bis zur Wirkung schreiben, und jeden Posten ohne Beleg vor dem Beiratsgespräch mit einem Holdout-Test versehen oder streichen.</p>]]></description>
+      <itunes:summary>CJ Gustafson zeigt mit Meritech-Daten, dass der Markt einen Punkt Wachstum gerade fünfmal so hoch bewertet wie einen Punkt Marge, Vercel zeigt, wie schnell Teams ihre KI-Modelle wechseln, und beides mündet in eine Belegzeile für jeden großen GTM-Budgetposten 2027.</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-12-14</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-12-14.mp3" length="7779254" type="audio/mpeg"/>
+      <itunes:duration>00:16:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 13.12. - Wer haftet, darf mehr verlangen</title>
       <itunes:title>CRO Daily 13.12. - Wer haftet, darf mehr verlangen</itunes:title>
@@ -1561,30 +1589,6 @@
       <guid isPermaLink="false">cro-daily-2026-10-16</guid>
       <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-16.mp3" length="7901935" type="audio/mpeg"/>
       <itunes:duration>00:16:27</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>CRO Daily 15.10. - Welche Kanäle 2026 wirken</title>
-      <itunes:title>CRO Daily 15.10. - Welche Kanäle 2026 wirken</itunes:title>
-      <description><![CDATA[<p>Der State of B2B GTM Report 2026 von Kyle Poyar und Maja Voje (dreihundert Befragte) zeigt, dass Netzwerk und Empfehlungen sowie kleine Veranstaltungen die wirksamsten Kanäle sind, während Kaltakquise und Online Werbung als überfüllt gelten; bei kleinen Vertragswerten sieht das Bild anders aus. Jason Lemkin empfiehlt, Kunden von Wettbewerbern zu fragen, was es für einen Wechsel bräuchte, und Wechselkosten aktiv zu übernehmen. Das Radar bringt Clays Agenten und die Frage nach messbarem Nutzen von Kontextschichten, einen Herstellertest zu Kontext für Vertriebs-KI und vier Fragen zur Eventauswahl; das Konzept ist The Mom Test.</p>
-
-<h3>Quellen</h3>
-<ul><li>&quot;2026 State of B2B GTM Report&quot; bzw. &quot;What&#x27;s working in B2B GTM in 2026&quot;, Kyle Poyar, Growth Unhinged, und &quot;The 2026 State of B2B GTM: What the Companies Are Betting On&quot;, Maja Voje, GTM Strategist, beide 14.10.2026 (Newsletter-Fassungen gelesen, Report mit 41 Seiten nicht; Selbstauskunft von 300 Befragten, überwiegend USA, von Tool-Partnern finanziert), <a href="https://www.growthunhinged.com/p/2026-state-of-b2b-gtm-report">https://www.growthunhinged.com/p/2026-state-of-b2b-gtm-report</a> und <a href="https://knowledge.gtmstrategist.com/p/2026-state-of-b2b-gtm-report">https://knowledge.gtmstrategist.com/p/2026-state-of-b2b-gtm-report</a></li>
-<li>&quot;Want to Steal a Customer From a Competitor? Ask Them What It Would Really Take&quot;, Jason Lemkin, SaaStr, 14.10.2026 (Zusammenfassung des Volltexts, Erfahrungsaussagen ohne Studie, Datum aus dem Feed), <a href="https://www.saastr.com/want-to-steal-a-customer-from-a-competitor-ask-them-what-it-would-take/">https://www.saastr.com/want-to-steal-a-customer-from-a-competitor-ask-them-what-it-would-take/</a></li>
-<li>&quot;The GTM Engineer Pulse #45&quot;, Jared, GTM Engineer School, 14.10.2026 (Newsletter, Herstellerangaben und LinkedIn-Zitate), <a href="https://gtmengineerschool.substack.com/p/the-gtm-engineer-pulse-45">https://gtmengineerschool.substack.com/p/the-gtm-engineer-pulse-45</a></li>
-<li>&quot;Operationalizing AI for revenue teams&quot;, Pouyan Salehi (Clearskies) im Newsletter The Signal, 14.10.2026 (Gastbeitrag eines Herstellers und Sponsors, Test vom Anbieter selbst), <a href="https://www.thesignal.club/p/operationalizing-ai-for-revenue-teams">https://www.thesignal.club/p/operationalizing-ai-for-revenue-teams</a></li>
-<li>&quot;Planning Your 2027 Event Calendar?&quot;, Jason Lemkin, SaaStr, 14.10.2026 (Veranstalter-Eigenangaben), <a href="https://www.saastr.com/2027aievents/">https://www.saastr.com/2027aievents/</a></li>
-</ul>
-<h3>Konzept des Tages</h3>
-<p>The Mom Test, Rob Fitzpatrick (2013); aus Modellwissen, Details im Buch prüfen. Die Verbindung mit Lemkins Wechselfrage ist eine eigene, ungetestete Ableitung.</p>
-
-<h3>Der eine Move</h3>
-<p>Schreibe diese Woche selbst zehn Kunden, die gekündigt oder sich gegen uns entschieden haben, eine kurze Mail ohne Link mit zwei Fragen: was der Auslöser war, als sie zuletzt nach einer Alternative gesucht haben, und was es gebraucht hätte, damit sie geblieben oder gekommen wären.</p>]]></description>
-      <itunes:summary>Der State of B2B GTM Report von Kyle Poyar und Maja Voje mit dreihundert Befragten, Lemkins Frage für Wechselkunden, drei Radar Meldungen und The Mom Test.</itunes:summary>
-      <pubDate>Thu, 15 Oct 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">cro-daily-2026-10-15</guid>
-      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-15.mp3" length="8684518" type="audio/mpeg"/>
-      <itunes:duration>00:18:05</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
