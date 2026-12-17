@@ -12,8 +12,35 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 16 Dec 2026 15:52:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:42:15 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 17.12. - Den alten Prozess nicht automatisieren</title>
+      <itunes:title>CRO Daily 17.12. - Den alten Prozess nicht automatisieren</itunes:title>
+      <description><![CDATA[<p>Kyle Poyar und Maja Voje zeigen in Growth Unhinged mit Daten von 300 GTM-Leads, dass über 70 Prozent inzwischen einen Schub durch KI sehen, Produktivität aber kaum in Pipeline übersetzt wird, und dass die meisten Teams nach Kyle Nortons Stufenmodell alte Prozesse automatisieren statt sie neu zu bauen; drei selbstlernende Abläufe (ngrok-Begriffsregister aus Sales-Calls, ZenABM-Signal-Outbound, selbstaktualisierende Battlecards) zeigen die Mechanik. Jason Lemkin argumentiert auf SaaStr, dass Agenten anders kaufen und kündigen, Jahresverträge Churn nur bis zur Verlängerung verstecken und jeder Kunde jedes Jahr neu gewonnen werden muss. Für ein SMB-Rechnungs-SaaS vor der E-Rechnungswelle heißt das: die Kundensprache aus Tickets und Calls in ein versioniertes Register holen und Antwortseiten danach bauen, und Nutzungsabfall nach Pflicht-Abschlüssen als Verlängerungsrisiko lesen.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>Self-driving GTM?, Kyle Poyar mit Maja Voje, Growth Unhinged (Newsletter), 16.12.2026 (Umfrage unter 300 GTM-Leads, Selbstauskünfte; Stufenmodell von Kyle Norton; Abläufe von Sam Richard/ngrok, Emilia Korczynska/ZenABM, Hugo Pereira/Frends und GitBook; vollständiger 60-Seiten-Report hinter Paywall nicht gelesen; beehiiv-gesponsert), <a href="https://www.growthunhinged.com/p/self-driving-gtm">https://www.growthunhinged.com/p/self-driving-gtm</a></li>
+<li>It&#x27;s Time for the Annual Contract to Die. It&#x27;s the Age of Agents., Jason Lemkin, SaaStr, 16.12.2026 (Erfahrungsbericht einer Firma; Beteiligungen und Sponsoren offengelegt), <a href="https://www.saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents/">https://www.saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents/</a></li>
+<li>Nothing in B2B Is Inevitable Anymore: Live from Granola HQ, Jason Lemkin, SaaStr-Newsletter, 16.12.2026 (Mitschrift eines Live-Gesprächs; ICONIQ-Zahlen aus zweiter Hand), <a href="https://cloud.substack.com/p/nothing-in-b2b-is-inevitable-anymore">https://cloud.substack.com/p/nothing-in-b2b-is-inevitable-anymore</a></li>
+<li>How Would I Redesign My Organization Today?, Tomasz Tunguz, Blog, 16.12.2026 (zitiert Anthropic Institute, Evidence from scaling agents at Anthropic, 15.12.2026; Original nicht gelesen), <a href="https://tomtunguz.com/how-would-i-redesign-my-organization-today/">https://tomtunguz.com/how-would-i-redesign-my-organization-today/</a></li>
+<li>Top 5 Learnings from the 100 Fastest-Growing AI Companies on Stripe, Jason Lemkin, SaaStr, 16.12.2026 (Stripe-Zahlungsvolumen, kein ARR; Zahlungsarten-Uplift als Konferenzaussage), <a href="https://www.saastr.com/top-5-learnings-from-the-100-fastest-growing-ai-companies-on-stripe-378-growth-142-countries-and-18-that-didnt-start-in-ai/">https://www.saastr.com/top-5-learnings-from-the-100-fastest-growing-ai-companies-on-stripe-378-growth-142-countries-and-18-that-didnt-start-in-ai/</a></li>
+</ul>
+<h3>Konzept des Tages</h3>
+
+<p>Michael Hammer, Reengineering Work: Don&#x27;t Automate, Obliterate (Harvard Business Review, 1990): erst fragen, warum ein Schritt existiert, dann beschleunigen; um Ergebnisse organisieren, den Nutzer des Ergebnisses den Prozess ausführen lassen, Information einmal an der Quelle erfassen. Beispiel Ford-Kreditorenbuchhaltung gegen Mazda. Aus Modellwissen.</p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis Freitag die Begriffe, mit denen Kunden in Tickets, Chats und Sales-Calls der letzten vier Wochen nach der E-Rechnung fragen, in ein versioniertes Register schreiben, die zwanzig häufigsten gegen Hilfeseiten und Website prüfen und für jede Lücke vor dem Jahreswechsel eine Antwortseite in genau dieser Sprache anlegen lassen.</p>]]></description>
+      <itunes:summary>Kyle Poyar und Maja Voje zeigen mit Daten von dreihundert GTM-Leads, dass KI die Produktivität hebt, die Pipeline aber kaum, und was die wenigen selbstlernenden Abläufe anders machen; Jason Lemkin erklärt, warum jeder Kunde jedes Jahr neu gewonnen werden muss.</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-12-17</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-12-17.mp3" length="8326449" type="audio/mpeg"/>
+      <itunes:duration>00:17:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 16.12. - Welcher Kunde kostet mehr, als er zahlt?</title>
       <itunes:title>CRO Daily 16.12. - Welcher Kunde kostet mehr, als er zahlt?</itunes:title>
@@ -1574,28 +1601,6 @@
       <guid isPermaLink="false">cro-daily-2026-10-19</guid>
       <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-19.mp3" length="7594346" type="audio/mpeg"/>
       <itunes:duration>00:15:49</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>CRO Daily 18.10. - Wie schlank darf ein GTM Team sein</title>
-      <itunes:title>CRO Daily 18.10. - Wie schlank darf ein GTM Team sein</itunes:title>
-      <description><![CDATA[<p>Jason Lemkin legt in SaaStr den Stellenabbau bei Cloudflare, Atlassian und Bending Spoons nebeneinander und leitet Regeln je Funktion ab: Backoffice und Demand Generation schneiden, Quota-Vertrieb bei Wachstum schützen. Brendan von The Signal fasst Interviews mit 20 Praktikern auf Clays Konferenz zusammen, mit Themen wie Datenqualität, Context Layer und Wartungskosten beim Selbstbauen. Das Konzept des Tages ist die Theory of Constraints, der Move eine Messung der Wartezeiten an vier Stufen vor der Welle im Januar.</p>
-
-<h3>Quellen</h3>
-<ul><li>&quot;Cloudflare Cut 20%. Atlassian Cut 10%, Mostly Engineers. Bending Spoons Cuts Up to 75%. All Three Are Growing Faster or Earning More. So How Lean Can B2B Teams Really Get?&quot;, Jason Lemkin, SaaStr, Mitte Oktober 2026 (Datum im Text nicht genannt, Feed 17.10.2026; Zusammenfassung des Volltexts, Unternehmenszahlen nicht gegen Quartalsberichte geprüft, Umsatz pro Mitarbeiter ist Lemkins Rechnung), <a href="https://www.saastr.com/cloudflare-cut-20-atlassian-cut-10-mostly-engineers-bending-spoons-cuts-up-to-75-all-three-got-better-so-how-lean-can-b2b-teams-really-get/">https://www.saastr.com/cloudflare-cut-20-atlassian-cut-10-mostly-engineers-bending-spoons-cuts-up-to-75-all-three-got-better-so-how-lean-can-b2b-teams-really-get/</a></li>
-<li>&quot;Lessons from interviewing 20 GTM operators at Clay&#x27;s conference&quot; (GTM Weekly Round-Up), Brendan, The Signal, 17.10.2026 (Mail vollständig gelesen; Gesprächseindrücke, Clay ist Presenting Sponsor und Veranstalter; Radar-Meldungen Gartner und Exa aus derselben Mail), <a href="https://thesignalco.substack.com">https://thesignalco.substack.com</a></li>
-<li>&quot;Strategiewechsel / Streit um Partnerschaft: Replit-CEO erklärt Zusammenarbeit mit Anthropic für beendet&quot;, t3n, 17.10.2026 (nur Überschrift und Teaser), <a href="https://t3n.de/news/streit-um-partnerschaft-replit-ceo-erklaert-zusammenarbeit-mit-anthropic-fuer-beendet-1768712/">https://t3n.de/news/streit-um-partnerschaft-replit-ceo-erklaert-zusammenarbeit-mit-anthropic-fuer-beendet-1768712/</a></li>
-</ul>
-<h3>Konzept des Tages</h3>
-<p>The Goal, Eliyahu M. Goldratt und Jeff Cox (1984): Theory of Constraints, fünf Schritte vom Engpass finden bis zur Wiederholung; aus Modellwissen, Details im Buch prüfen. Die Übertragung auf Go-to-Market und die Welle im Januar ist eine eigene Ableitung.</p>
-
-<h3>Der eine Move</h3>
-<p>Miss für die letzten 90 Tage die Wartezeit (Median und 90. Perzentil) von Anmeldung bis erstem menschlichen Kontakt, bis erstem Einstiegsschritt, von Ticket bis erster Antwort und von Abschluss bis erster korrekter Rechnung, und entscheide über Köpfe und Agenten erst für die Stufe mit dem größten Stau.</p>]]></description>
-      <itunes:summary>SaaStr Auswertung zu Stellenabbau bei Cloudflare, Atlassian und Bending Spoons mit Regeln je Funktion, Interviews vom Clay Kongress, Radar zu Gartner, Exa und Replit, Theory of Constraints und ein Wartezeiten Test für die Woche.</itunes:summary>
-      <pubDate>Sun, 18 Oct 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">cro-daily-2026-10-18</guid>
-      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-18.mp3" length="7657134" type="audio/mpeg"/>
-      <itunes:duration>00:15:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
