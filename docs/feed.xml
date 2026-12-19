@@ -12,8 +12,34 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 18 Dec 2026 11:02:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:43:07 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 19.12. - Zombies vor dem Budgetjahr stoppen</title>
+      <itunes:title>CRO Daily 19.12. - Zombies vor dem Budgetjahr stoppen</itunes:title>
+      <description><![CDATA[<p>Maja Voje veröffentlicht im GTM Strategist neue Rohdaten aus der Umfrage unter 300 GTM-Leads: Teams betreiben im Schnitt 5,4 Kernkanäle und 5,1 Experimente, nur 8 Prozent der Experimente werden Top-3-Treiber (Kernkanäle 43 Prozent), und 67,5 Prozent der Mehrinvestitionen für 2027 gehen an Kanäle außerhalb der Top 3, während nur 45 Prozent der bewiesenen Top-3-Kanäle mehr Budget bekommen; ihre Antwort ist eine Commit-or-Kill-Matrix. Steffen Thomas zeigt auf deutsche-startups mit Creditreform-Daten (39,63 Tage bis Zahlungseingang), wie die Soll-Besteuerung kleine Firmen die Umsatzsteuer vorfinanzieren lässt und dass die Ist-Besteuerung auf Antrag unter derselben 800.000-Euro-Schwelle möglich ist, die auch die E-Rechnungs-Versandpflicht 2027 trennt. Für ein SMB-Rechnungs-SaaS vor der E-Rechnungswelle heißt das: Abbruchkriterien für Experimente vor der Welle festlegen, und für Kunden unter der Schwelle mit Liquidität statt Pflicht argumentieren.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>The AI for GTM Report: It&#x27;s Time to Show the Money, Maja Voje (mit Kyle Poyar), GTM Strategist, 18.12.2026 (Newsletter-Volltext per Mail, gesponsert von Viktor, Clay, FullEnrich, HubSpot for Startups, Ploy, Primer; Bonusdaten aus der Umfrage, Report selbst hinter Paywall von Growth Unhinged nicht gelesen; Selbstauskünfte; Zapier-Zahl aus Fremdquelle), <a href="https://knowledge.gtmstrategist.com/p/ai-for-gtm-report">https://knowledge.gtmstrategist.com/p/ai-for-gtm-report</a></li>
+<li>Die Rechnung, die du zahlst, bevor du bezahlt wirst, Steffen Thomas (Tatort Unternehmer), deutsche-startups.de, 18.12.2026 (Gastbeitrag, Creditreform- und Insolvenzzahlen, keine Steuerberatung), <a href="https://www.deutsche-startups.de/2026/12/18/die-rechnung-die-du-zahlst-bevor-du-bezahlt-wirst/">https://www.deutsche-startups.de/2026/12/18/die-rechnung-die-du-zahlst-bevor-du-bezahlt-wirst/</a></li>
+<li>A Violent Rotation Beneath the Surface, Tomasz Tunguz, 18.12.2026 (Koyfin-Export vom 17.12., 90 Firmen), <a href="https://tomtunguz.com/half-of-software-gained-no-value-in-2026/">https://tomtunguz.com/half-of-software-gained-no-value-in-2026/</a></li>
+<li>Our AI VP of Revenue &quot;10K&quot; Graded 500 B2B Apps. He&#x27;d Only Buy 43 Outright., Jason Lemkin, SaaStr, 18.12.2026 (Empfehlungen eines Agenten, keine Käufe; Autor offenlegt Replit-Nutzung), <a href="https://www.saastr.com/i-graded-500-apps-id-buy-just-43-outright/">https://www.saastr.com/i-graded-500-apps-id-buy-just-43-outright/</a></li>
+</ul>
+<h3>Konzept des Tages</h3>
+
+<p>Annie Duke, Quit: The Power of Knowing When to Walk Away (Portfolio, 2022): Kill Criteria aus Zustand und Datum, Monkeys and Pedestals; dazu Barry M. Staw, Knee-Deep in the Big Muddy (Organizational Behavior and Human Performance, 1976) zur Eskalation des Commitments. Aus Modellwissen.</p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis Mittwoch alle laufenden Kanäle und Experimente auf die Commit-or-Kill-Matrix legen, für jedes Experiment ein Abbruchkriterium aus Zustand und Datum festschreiben, das an zahlenden Kunden statt an Januarvolumen gemessen wird, und die Zombies vor dem Jahreswechsel stoppen, bevor das Budget für das erste Quartal sie fortschreibt.</p>]]></description>
+      <itunes:summary>Maja Voje zeigt mit neuen Rohdaten aus der Umfrage unter dreihundert GTM-Leads, dass Teams fast so viele Experimente wie Kernkanäle betreiben und das Budget für 2027 überwiegend in unbewiesene Wetten fließt; dazu die Umsatzsteuerlücke zwischen Rechnung und Zahlungseingang, die kleine Firmen genau an der Achthunderttausend-Euro-Schwelle trifft.</itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-12-19</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-12-19.mp3" length="7852589" type="audio/mpeg"/>
+      <itunes:duration>00:16:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 18.12. - Der Kunde bleibt, der Umsatz geht</title>
       <itunes:title>CRO Daily 18.12. - Der Kunde bleibt, der Umsatz geht</itunes:title>
@@ -1581,30 +1607,6 @@
       <guid isPermaLink="false">cro-daily-2026-10-21</guid>
       <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-21.mp3" length="7193066" type="audio/mpeg"/>
       <itunes:duration>00:14:59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>CRO Daily 20.10. - Agenten warten auf Menschen</title>
-      <itunes:title>CRO Daily 20.10. - Agenten warten auf Menschen</itunes:title>
-      <description><![CDATA[<p>Anthropic legt in einem Bericht über die eigene Belegschaft offen, dass Agenten ein Mehrfaches der menschlichen Arbeitsstunden leisten und trotzdem die meiste Zeit auf Menschen warten. Jason Lemkin liefert dazu eine Checkliste mit Fehlern bei der Einstellung von Vertriebsleitern. Das Konzept des Tages ist Conways Gesetz, der Move ein Entscheidungsprotokoll für diese Woche.</p>
-
-<h3>Quellen</h3>
-<ul><li>&quot;How employment is changing at Anthropic&quot;, Anthropic, 16.10.2026 (nur Kernzahlen aus einer Zusammenfassung gelesen, Volltext nicht gelesen; Zahlen aus dem eigenen Betrieb, nicht extern geprüft), <a href="https://www.anthropic.com/research/employment-at-anthropic">https://www.anthropic.com/research/employment-at-anthropic</a></li>
-<li>&quot;5 Interesting Learnings From Anthropic&#x27;s Data on Its Own Workforce: Junior Technical Hiring Down From 27% to 9%, Agents Working 6x the Hours of Humans, and Agents Waiting on a Human 80% of the Time&quot;, Jason Lemkin, SaaStr, 19.10.2026 (Zusammenfassung des Volltexts; Einschätzungen des Autors), <a href="https://www.saastr.com/5-interesting-learnings-from-anthropics-data-on-its-own-workforce-junior-technical-hiring-down-from-27-to-9-agents-working-6x-the-hours-of-humans-and-agents-waiting-on-a-human-80-of-the-time/">https://www.saastr.com/5-interesting-learnings-from-anthropics-data-on-its-own-workforce-junior-technical-hiring-down-from-27-to-9-agents-working-6x-the-hours-of-humans-and-agents-waiting-on-a-human-80-of-the-time/</a></li>
-<li>&quot;The Top 10 Mistakes I See In The CRO / VP of Sales Hiring Process&quot;, Jason Lemkin, SaaStr, ohne Datum im Text, am 19.10.2026 im Feed (Erfahrungswerte, keine Studie), <a href="https://www.saastr.com/the-top-10-mistakes-i-see-in-the-vp-of-sales-hiring-process/">https://www.saastr.com/the-top-10-mistakes-i-see-in-the-vp-of-sales-hiring-process/</a></li>
-<li>&quot;#StartupTicker&quot;, deutsche-startups.de, 19.10.2026 (TaxTech-Abschnitt nach einer Analyse von Resat Ozutok, TechCredit Partners, nur über den Ticker gelesen; Integral-Betrag widersprüchlich; Flowstate nach Eigenangaben), <a href="https://www.deutsche-startups.de/2026/10/19/ask-me-anything-flowstate-taxtech-trade-republic-solaris-hellion-tech/">https://www.deutsche-startups.de/2026/10/19/ask-me-anything-flowstate-taxtech-trade-republic-solaris-hellion-tech/</a></li>
-<li>&quot;What if They&#x27;re All Clouds?&quot;, Tomasz Tunguz, 18.10.2026 (Umsatzzahlen Schätzungen des Autors; Preise nach Artificial Analysis, Marktanteil nach Ramp, jeweils zitiert), <a href="https://tomtunguz.com/what-if-they-are-all-clouds/">https://tomtunguz.com/what-if-they-are-all-clouds/</a></li>
-</ul>
-<h3>Konzept des Tages</h3>
-<p>&quot;How Do Committees Invent?&quot;, Melvin E. Conway, Datamation, 1968: Conways Gesetz; aus Modellwissen, Details im Aufsatz prüfen. Die Übertragung auf Go to Market und Agenten ist eine eigene Ableitung.</p>
-
-<h3>Der eine Move</h3>
-<p>Lege ein Entscheidungsprotokoll für die letzten zehn größeren Go-to-Market-Entscheidungen an (wer, wo, Begründung auffindbar ja oder nein), nimm die Zahl der nicht auffindbaren Begründungen als Ausgangswert und trage jede neue Entscheidung dieser Woche an einem Ort ein, den Menschen und Agenten lesen können.</p>]]></description>
-      <itunes:summary>Anthropic legt offen, wie KI Agenten die eigene Belegschaft verändern, Lemkin zu Fehlern bei der Einstellung von Vertriebsleitern, Radar zu Kanzlei Roll-ups und Cloud Bewertung, Conways Gesetz und ein Entscheidungsprotokoll für die Woche.</itunes:summary>
-      <pubDate>Tue, 20 Oct 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">cro-daily-2026-10-20</guid>
-      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-20.mp3" length="8050727" type="audio/mpeg"/>
-      <itunes:duration>00:16:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
