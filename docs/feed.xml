@@ -12,8 +12,38 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 22 Dec 2026 12:30:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:43:25 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 23.12. - Wenn der Zulieferer zwei Wochen ausfällt</title>
+      <itunes:title>CRO Daily 23.12. - Wenn der Zulieferer zwei Wochen ausfällt</itunes:title>
+      <description><![CDATA[<p>Conga, ein Dienst für Angebote und Verträge, brauchte nach einem Einbruch dreizehn Tage bis zur vollen Rückkehr und war laut Jason Lemkin eine von 23 Integrationen, die Salesforce binnen rund sechs Wochen abschaltete; Kunden konnten nichts davon selbst beschleunigen. Übertragen auf ein SMB-Rechnungs-SaaS vor der E-Rechnungswelle heißt das: die fremden Dienste zwischen Anmeldung, erster E-Rechnung und erster Zahlung auflisten, nach Folgen sortieren und für die kritischen einen Ersatzweg samt kommerzieller Entscheidung vorab festlegen. Dazu Emily Kramer (MKT1) über Produkte, die im Hintergrund arbeiten, und OpenRouters Rezept, Nutzungsdaten wie ein eigenes Produkt zu vermarkten.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>Conga Went Dark for 13 Days in Q4. It Was One of 23 Salesforce Integrations Shut Off in Six Weeks., Jason Lemkin, SaaStr, 22.12.2026 (Volltext; 17 der 23 Meldungen und das Reddit-Beispiel dort nach Thomas Morgan, Salesforce Ben, Original nicht abrufbar), <a href="https://www.saastr.com/conga-went-dark-for-13-days-in-q4-it-was-one-of-23-salesforce-integrations-shut-off-in-six-weeks/">https://www.saastr.com/conga-went-dark-for-13-days-in-q4-it-was-one-of-23-salesforce-integrations-shut-off-in-six-weeks/</a></li>
+<li>Understanding Salesforce Connected App or External Client App Suspension, Salesforce Security Team, 23.11.2026 (Zusammenfassung des Volltexts), <a href="https://salesforce.com/blog/understanding-salesforce-connected-app-or-external-client-app-suspension">https://salesforce.com/blog/understanding-salesforce-connected-app-or-external-client-app-suspension</a></li>
+<li>What happened in our November cybersecurity incident, Airbyte, 01.12.2026, aktualisiert 03.12.2026 (Zusammenfassung des Volltexts; die frühere Angabe unter 1 Prozent stammt aus Lemkins Text), <a href="https://airbyte.com/blog/what-happened-in-november">https://airbyte.com/blog/what-happened-in-november</a></li>
+<li>How 7 developer-focused companies built visible brands (Invisible Products, Teil 2 von 3), Emily Kramer, MKT1 Newsletter, 22.12.2026 (Volltext per Mail, gesponserte Ausgabe; Studie zu Statistiken in KI-Antworten nicht geprüft), <a href="https://newsletter.mkt1.co/p/invisible-products-part-2">https://newsletter.mkt1.co/p/invisible-products-part-2</a></li>
+<li>DATEV Mittelstandsindex November 2026, DATEV, 19.11.2026 (Pressemitteilung), <a href="https://www.datev.de/web/de/berufsgruppenuebergreifend/presse/presseinformationen/meldungen-2026/datev-mittelstandsindex-november-2026">https://www.datev.de/web/de/berufsgruppenuebergreifend/presse/presseinformationen/meldungen-2026/datev-mittelstandsindex-november-2026</a></li>
+<li>Why Ramp killed its AI SDR, the great buying signal lie, and 2027&#x27;s biggest GTM problems, Brendan Short, The Signal, 22.12.2026 (Newsletter; verlinkte Beiträge nicht gelesen), <a href="https://www.thesignal.club/p/why-ramp-killed-its-ai-sdr-the-great">https://www.thesignal.club/p/why-ramp-killed-its-ai-sdr-the-great</a></li>
+<li>AI Skill of the Day: Give your AI agent a stopping point, The Neuron, 22.12.2026 (Newsletter), <a href="https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78">https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78</a></li>
+<li>StartupTicker: Peec AI knackt 25 Millionen ARR, deutsche-startups.de, 22.12.2026 (Selbstauskunft des Gründers via LinkedIn), <a href="https://www.deutsche-startups.de/2026/12/22/hrtech-factorial-personio-gruenderplattform-peec-ai-beo-energy-haiilo/">https://www.deutsche-startups.de/2026/12/22/hrtech-factorial-personio-gruenderplattform-peec-ai-beo-energy-haiilo/</a></li>
+</ul>
+<h3>Konzept des Tages</h3>
+
+<p>Charles Perrow, Normal Accidents: Living with High-Risk Technologies (1984): Wo Teile auf ungeplante Weise zusammenwirken und zugleich eng gekoppelt sind, folgen Unfälle aus dem Aufbau des Systems; Verbindungen streichen und Puffer einbauen hilft oft mehr als ein ungetestetes Zweitsystem. Aus Modellwissen, nicht nachgelesen. Die Rechnung mit hundert Zahlern und zwanzig Euro im Hauptstück ist ein erfundenes Beispiel.</p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis zum 30. Dezember die drei fremden Dienste bestimmen, ohne die im Januar keine Anmeldung, keine E-Rechnung oder keine Zahlung durchgeht, für jeden einen Ersatzweg mit Namen und Kundentext festlegen und einen davon in der Testumgebung einmal durchspielen.</p>]]></description>
+      <itunes:summary>Der Angebots- und Vertragsdienst Conga war im vierten Quartal dreizehn Tage nicht voll verfügbar und einer von 23 Diensten, die Salesforce binnen sechs Wochen abschalten ließ; was das für den Weg zur ersten E-Rechnung im Januar heißt, dazu Emily Kramer über Firmen, die ihre Nutzungsdaten wie ein eigenes Produkt vermarkten.</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-12-23</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-12-23.mp3" length="7202292" type="audio/mpeg"/>
+      <itunes:duration>00:15:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 22.12. - Wenn der Berater zum Abwarten rät</title>
       <itunes:title>CRO Daily 22.12. - Wenn der Berater zum Abwarten rät</itunes:title>
@@ -1589,32 +1619,6 @@
       <guid isPermaLink="false">cro-daily-2026-10-25</guid>
       <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-25.mp3" length="7317487" type="audio/mpeg"/>
       <itunes:duration>00:15:14</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>CRO Daily 24.10. - Wenn ein Prozent die KI-Rechnung zahlt</title>
-      <itunes:title>CRO Daily 24.10. - Wenn ein Prozent die KI-Rechnung zahlt</itunes:title>
-      <description><![CDATA[<p>Jason Lemkin fasst bei SaaStr den Vortrag des Preisberaters Ulrik Lehrskov-Schmidt zusammen: Bei KI-Funktionen sind Kosten und Wert pro Konto stark schief verteilt, und beide Kurven brauchen unterschiedliche Antworten (Preisdesign gegen Nutzungsgrenzen). Ein zweiter Lemkin-Beitrag beschreibt Agent-Led Growth, also Softwarekäufe, die ein Agent vorauswählt; alle Fälle sind Einzelerfahrungen aus seinen eigenen Firmen. Im Radar stehen Anthropic-Umsatz und Preiswettbewerb, Wachstum ohne Wagniskapital und Tunguz&#x27; Vergleich von Internet- und KI-Aufbau.</p>
-
-<h3>Quellen</h3>
-
-<ul><li>The Double Hockey Stick: Why 1% of Your Users Now Drive 75% of Your AI Costs, and What Figma, Clay, and Higgsfield Are Doing About It, Jason Lemkin (Vortrag Ulrik Lehrskov-Schmidt), SaaStr, 23.10.2026 (Feeddatum, kein Datum im Text; Zahlen sind Selbstauskunft des Beraters), <a href="https://www.saastr.com/the-double-hockey-stick-why-1-of-your-users-now-drive-75-of-your-ai-costs-and-what-figma-clay-and-higgsfield-are-doing-about-it/">https://www.saastr.com/the-double-hockey-stick-why-1-of-your-users-now-drive-75-of-your-ai-costs-and-what-figma-clay-and-higgsfield-are-doing-about-it/</a></li>
-<li>The New &quot;Ask Your Developer&quot; Is Ask Your Agent. And It&#x27;s The Marketing Battle You Have to Win Now, Jason Lemkin, SaaStr, 23.10.2026 (Feeddatum, kein Datum im Text; Einzelfälle, Vercel-Zahl berichtet), <a href="https://www.saastr.com/the-new-ask-your-developer-is-ask-your-agent/">https://www.saastr.com/the-new-ask-your-developer-is-ask-your-agent/</a></li>
-<li>20VC x SaaStr: $20M ARR and Unfundable, Anthropic&#x27;s $16.8B Quarter, and Modal at $15.75B, Jason Lemkin, SaaStr, 22.10.2026 (Feeddatum; Zahlen berichtet, nicht geprüft), <a href="https://www.saastr.com/20vc-x-saastr-20m-arr-and-unfundable-anthropics-16-8b-quarter-and-modal-at-15-75b/">https://www.saastr.com/20vc-x-saastr-20m-arr-and-unfundable-anthropics-16-8b-quarter-and-modal-at-15-75b/</a></li>
-<li>How Large is the AI Circle?, Tomasz Tunguz, tomtunguz.com, 23.10.2026 (Volltext gelesen, Fußnotenquellen nicht geprüft), <a href="https://tomtunguz.com/how-large-is-the-ai-circle/">https://tomtunguz.com/how-large-is-the-ai-circle/</a></li>
-</ul>
-<h3>Konzept des Tages</h3>
-
-<p>Good Strategy Bad Strategy, Richard Rumelt (2011): der Kernel aus Diagnose, leitender Richtlinie und koordinierten Handlungen. Aus Modellwissen, nicht gegen das Buch geprüft.</p>
-
-<h3>Der eine Move</h3>
-
-<p>Nutzung der letzten neunzig Tage pro Konto sortieren und ablesen, wie viele Konten null Nutzung haben und welchen Anteil das oberste Prozent trägt, als Diagnose für die Preisstudie.</p>]]></description>
-      <itunes:summary>Warum bei KI-Funktionen die Kosten einer Handvoll Nutzer explodieren können, wie Software-Käufer künftig ihre Agenten fragen und was Rumelts Kernel für eine Preisentscheidung bedeutet.</itunes:summary>
-      <pubDate>Sat, 24 Oct 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">cro-daily-2026-10-24</guid>
-      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-24.mp3" length="7756977" type="audio/mpeg"/>
-      <itunes:duration>00:16:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
