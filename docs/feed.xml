@@ -12,8 +12,41 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 27 Dec 2026 11:39:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:44:14 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 28.12. - Wenn der Tariftipp Kunden kostet</title>
+      <itunes:title>CRO Daily 28.12. - Wenn der Tariftipp Kunden kostet</itunes:title>
+      <description><![CDATA[<p>In einem Feldexperiment mit 64.147 Mobilfunkkunden stieg die Kündigungsquote binnen drei Monaten von 6,4 auf 10,0 Prozent, nachdem der Anbieter per Telefon einen passenderen Tarif empfohlen hatte; am stärksten traf es Kunden mit hohem und schwankendem Verbrauch. Für ein SMB-Rechnungs-SaaS vor der E-Rechnungswelle heißt das: Der Januar mit seinen Ausreißern ist ein schlechter Monat für Tariftipps an den Bestand. Dazu CJ Gustafson über Bruttomarge gegen Bruttogewinn, Cloudflares Umsatz pro Kopf, KI-Prüfkompetenz bei Einsteigern und das Uplift-Modell.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>The Perils of Proactive Churn Prevention Using Plan Recommendations: Evidence from a Field Experiment, Eva Ascarza, Raghuram Iyengar und Martin Schleicher, Journal of Marketing Research 53(1), Februar 2016 (Original, in großen Teilen gelesen; ein Mobilfunkanbieter, drei Monate Beobachtung), <a href="https://business.columbia.edu/sites/default/files-efs/pubfiles/12782/Perils_Ascarza.pdf">https://business.columbia.edu/sites/default/files-efs/pubfiles/12782/Perils_Ascarza.pdf</a></li>
+<li>Why Offering Rewards to Stay Can Drive Customers Away, Interview mit Raghuram Iyengar, Knowledge at Wharton, 11.06.2015 (Zusammenfassung, Hintergrund), <a href="https://knowledge.wharton.upenn.edu/article/why-retention-plans-dont-work/">https://knowledge.wharton.upenn.edu/article/why-retention-plans-dont-work/</a></li>
+<li>easybill, öffentliche Preisseite, abgerufen 28.12.2026 (Dokumentkontingente, 0,29 Euro je weiteres Dokument, gedeckelter Aufschlag), <a href="https://www.easybill.de/preise">https://www.easybill.de/preise</a></li>
+<li>What&#x27;s More Important: Gross &quot;Margins&quot; or &quot;Profits&quot;?, CJ Gustafson, Mostly Metrics, 27.12.2026 (Zusammenfassung des Volltexts, gesponsert von Tabs), <a href="https://www.mostlymetrics.com/p/what-s-more-important-gross-margins-or-profits">https://www.mostlymetrics.com/p/what-s-more-important-gross-margins-or-profits</a></li>
+<li>Aktionärsbrief 2007, Warren Buffett, Berkshire Hathaway, Februar 2008 (Passage zu See&#x27;s Candy im Original), <a href="https://www.berkshirehathaway.com/letters/2007ltr.pdf">https://www.berkshirehathaway.com/letters/2007ltr.pdf</a></li>
+<li>How Big Should a B2B Leader Be in the AI Era?, Jason Lemkin, SaaStr, 27.12.2026 (Zusammenfassung des Volltexts, Mitarbeiterzahlen teils geschätzt), <a href="https://www.saastr.com/how-big-should-a-b2b-leader-be-in-the-ai-era-cloudflare-says-675k-per-employee-most-are-17-36-over/">https://www.saastr.com/how-big-should-a-b2b-leader-be-in-the-ai-era-cloudflare-says-675k-per-employee-most-are-17-36-over/</a></li>
+<li>The &#x27;Consequence&#x27; Gap: What Employers Want from Entry-Level Tech Talent, Burning Glass Institute, November 2026 (Zusammenfassung der Studienseite), <a href="https://www.burningglassinstitute.org/research/the-consequence-gap">https://www.burningglassinstitute.org/research/the-consequence-gap</a></li>
+<li>Why Train Junior Developers When AI Can Write the Code?, Robbrecht van Amerongen, 20.12.2026 (Zusammenfassung), <a href="https://amerongen.me/leadership/management/training-junior-developers-with-ai/">https://amerongen.me/leadership/management/training-junior-developers-with-ai/</a></li>
+<li>AI just got promoted to middle management, The Neuron, 27.12.2026 (Fundstelle für die beiden vorigen Quellen), <a href="https://www.theneurondaily.com/p/your-first-job-might-be-managing-ai">https://www.theneurondaily.com/p/your-first-job-might-be-managing-ai</a></li>
+</ul>
+<p>Eigene Rechnungen: 828 Annahmen von 54.089 Angerufenen gleich 1,5 Prozent; 3,6 Prozentpunkte mehr Kündigungen geteilt durch 1,5 gleich gut zwei zusätzlich verlorene Kunden je Annahme; rund tausend Konten je Gruppe als Überschlag für 80 Prozent Teststärke bei 6,4 gegen 10,0 Prozent. Das Beispiel mit zwanzig und zehn Euro ist erfunden. Dass der Januar für Tarifempfehlungen besonders ungeeignet ist, ist eine Schlussfolgerung, die Studie hat keine Saison untersucht.</p>
+
+<h3>Konzept des Tages</h3>
+
+<p>Uplift-Modell mit vier Gruppen (Überzeugbare, Sichere, Verlorene, schlafende Hunde), zurückgehend auf Nicholas Radcliffe und Patrick Surry (Differential Response Analysis, 1999), Einordnung aus Modellwissen; Fallzahlen aus Detlef Schoder und Jannik Rößler, To Treat or Not to Treat, California Management Review, 11.11.2025 (Zusammenfassung des Volltexts), <a href="https://cmr.berkeley.edu/2025/11/to-treat-or-not-to-treat-five-lessons-learned-from-using-uplift-modeling-to-optimize-marketing-campaigns/">https://cmr.berkeley.edu/2025/11/to-treat-or-not-to-treat-five-lessons-learned-from-using-uplift-modeling-to-optimize-marketing-campaigns/</a></p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis Donnerstag, den 31. Dezember, jede verbrauchsbasierte Tarifempfehlung an Bestandskunden bis Ende März pausieren oder auf eine zufällige Hälfte begrenzen und den Hinweis bei überschrittenem Kontingent auf einen Satz umstellen, der Kosten, Deckel und die Entwarnung nennt, dass die Rechnungen weiter rausgehen.</p>]]></description>
+      <itunes:summary>Ein Feldexperiment mit 64.147 Kunden zeigt, warum die gut gemeinte Empfehlung eines besseren Tarifs die Kündigungen von 6,4 auf 10 Prozent trieb; dazu CJ Gustafson über Bruttomarge gegen Bruttogewinn, Cloudflares Umsatz pro Kopf und die vier Kundengruppen des Uplift-Modells.</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-12-28</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-12-28.mp3" length="7304043" type="audio/mpeg"/>
+      <itunes:duration>00:15:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 27.12. - Der Rückruf braucht ein Versprechen</title>
       <itunes:title>CRO Daily 27.12. - Der Rückruf braucht ein Versprechen</itunes:title>
@@ -1613,29 +1646,6 @@
       <guid isPermaLink="false">cro-daily-2026-10-30</guid>
       <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-30.mp3" length="7947632" type="audio/mpeg"/>
       <itunes:duration>00:16:33</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>CRO Daily 29.10. - Wenn die Nutzergebühr fällt, steigt der Verbrauch</title>
-      <itunes:title>CRO Daily 29.10. - Wenn die Nutzergebühr fällt, steigt der Verbrauch</itunes:title>
-      <description><![CDATA[<p>Databricks hat laut einem Gespräch mit dem Chief Revenue Officer die Gebühr pro Nutzer gestrichen und danach deutlich mehr Verbrauch gesehen, dazu Outbound mit gleich bleibender SDR-Zahl und Demos auf Branchendaten. Im zweiten Stück geht es um die Schuldenwand der Software-Branche 2028 und 2029 und was sie für Wettbewerbsbeobachtung und Talentmarkt bedeutet. Als Konzept dient die eine Kennzahl, die gerade zählt, aus Lean Analytics.</p>
-
-<h3>Quellen</h3>
-<ul><li>Databricks CRO Ron Gabrisko: 5 Interesting Learnings on Selling at a $190B AI Company, Jason Lemkin, SaaStr, Feeddatum 28.10.2026 (Zusammenfassung eines Podcast-Gesprächs mit Sam Blond, im Text kein Veröffentlichungsdatum, Zahlen Aussagen im Gespräch, nicht gegen Originale geprüft): <a href="https://www.saastr.com/databricks-cro-ron-gabrisko-5-interesting-learnings-on-selling-at-a-200b-ai-company-flat-sdr-headcount-6-10-reply-rates-and-free-seats-that-unlocked-consumption/">https://www.saastr.com/databricks-cro-ron-gabrisko-5-interesting-learnings-on-selling-at-a-200b-ai-company-flat-sdr-headcount-6-10-reply-rates-and-free-seats-that-unlocked-consumption/</a></li>
-<li>The $300 Billion Software Debt Wall, Jason Lemkin, SaaStr, Feeddatum 28.10.2026 (stützt sich auf WSJ, PitchBook, BIS, Moody&#x27;s u. a., nicht gegen Originale geprüft, Prognose): <a href="https://www.saastr.com/the-300-billion-software-debt-wall-the-big-b2b-defaults-unfortunately-havent-even-started-yet/">https://www.saastr.com/the-300-billion-software-debt-wall-the-big-b2b-defaults-unfortunately-havent-even-started-yet/</a></li>
-<li>10 Months Into AI for GTM That Actually Works, Jason Lemkin, SaaStr, Feeddatum 28.10.2026 (Aussagen des Autors und seiner Gesprächspartner, ICONIQ-Zahlen sekundär): <a href="https://www.saastr.com/10-months-into-ai-for-gtm-that-actually-works-the-cro-matters-more-than-ever-every-other-gtm-role-is-in-flux/">https://www.saastr.com/10-months-into-ai-for-gtm-that-actually-works-the-cro-matters-more-than-ever-every-other-gtm-role-is-in-flux/</a></li>
-<li>Beyond Automation at OpenAI, Tomasz Tunguz, 28.10.2026 (nur Ankündigungstext zu einem Gespräch am 06.11.): <a href="https://tomtunguz.com/arvind-kc-office-hours/">https://tomtunguz.com/arvind-kc-office-hours/</a></li>
-</ul>
-<h3>Konzept des Tages</h3>
-<p>Lean Analytics, Alistair Croll und Benjamin Yoskovitz: One Metric That Matters, die eine Kennzahl pro Phase. Aus Modellwissen, nicht aus einer heutigen Quelle.</p>
-
-<h3>Der eine Move</h3>
-<p>Nimm die letzten rund 200 Testkonten, halte fest, ob sie innerhalb von 30 Tagen bezahlt haben und welche Handlung sie in den ersten sieben Tagen vorgenommen haben, und benenne bis Freitag die eine Handlung, die Zahlende am deutlichsten von Nichtzahlenden unterscheidet.</p>]]></description>
-      <itunes:summary>Der Databricks-CRO über Preismodell, flache SDR-Zahl und Zeit beim Kunden, dazu die Schuldenwand der Software-Branche und Lean Analytics als Konzept.</itunes:summary>
-      <pubDate>Thu, 29 Oct 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">cro-daily-2026-10-29</guid>
-      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-29.mp3" length="7920190" type="audio/mpeg"/>
-      <itunes:duration>00:16:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
