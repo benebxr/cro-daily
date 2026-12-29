@@ -12,8 +12,46 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 14:00:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:44:00 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 29.12. - Was nach der Pflichtwelle bleibt</title>
+      <itunes:title>CRO Daily 29.12. - Was nach der Pflichtwelle bleibt</itunes:title>
+      <description><![CDATA[<p>Italien hat die E-Rechnungspflicht zwischen Unternehmen zum 1. Januar 2019 eingeführt, und die Investorenberichte von TeamSystem (Fatture in Cloud) zeigen, was danach geschah: Der Umsatz mit Kleinstkunden wuchs weiter, das Neugeschäft lag ein Jahr nach der Welle 38 Prozent unter dem Wellenquartal (teils Corona), und die externen Supportkosten sprangen auf das Dreieinhalbfache, bevor sie um ein Drittel fielen. Für ein SMB-Rechnungs-SaaS heißt das: Pflichtkunden und übriges Neugeschäft ab dem ersten Tag getrennt zählen und den späteren Vorjahresvergleich vorher erklären. Dazu der dreitägige Ausfall von FreshBooks, die Neukundenzahlen von HubSpot und Monday, der Norwest-Benchmark und der Vorzieheffekt am Beispiel der US-Abwrackprämie.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>2019 Q1 Financial Review, TeamSystem, 08.05.2019 (Original, in Auszügen), <a href="https://www.teamsystem.com/media/files/1119_2019%2031%2003%20News.pdf">https://www.teamsystem.com/media/files/1119_2019%2031%2003%20News.pdf</a></li>
+<li>Investors Presentation Q3 2019, TeamSystem, 19.11.2019 (Original, in Auszügen; Verkaufsfokus nach zwei Quartalen wieder auf Kernsoftware), <a href="https://teamsystem.com/media/files/904_185_2019%2011%2019%20-%20INVESTORS%20PRESENTATION%20Q3%202019%20v6.pdf">https://teamsystem.com/media/files/904_185_2019%2011%2019%20-%20INVESTORS%20PRESENTATION%20Q3%202019%20v6.pdf</a></li>
+<li>Bondholders Presentation FY 2019, TeamSystem, 09.04.2020 (Original, in Auszügen; Kundenzahlen mit Fußnote zu über Steuerberater angebundenen Kunden), <a href="https://teamsystem.com/media/files/903_189_2020%2004%2009%20BONDHOLDERS%20PRESENTATION%20DEF.pdf">https://teamsystem.com/media/files/903_189_2020%2004%2009%20BONDHOLDERS%20PRESENTATION%20DEF.pdf</a></li>
+<li>Investors Presentation Q2 2020, TeamSystem, 30.07.2020 (Original, in Auszügen; Neugeschäft pro Monat ohne E-Rechnungseffekt), <a href="https://teamsystem.com/media/files/901_192_2020%2007%2030%20-%20INVESTORS%20PRESENTATION%20Q2%202020_V12.pdf">https://teamsystem.com/media/files/901_192_2020%2007%2030%20-%20INVESTORS%20PRESENTATION%20Q2%202020_V12.pdf</a></li>
+<li>FY 2020 Financial Review, TeamSystem, 2021 (Original, in Auszügen; Neugeschäft pro Quartal, Verlängerungsquote), <a href="https://www.teamsystem.com/media/files/1107_2020%2031%2012%20News.pdf">https://www.teamsystem.com/media/files/1107_2020%2031%2012%20News.pdf</a></li>
+<li>Investors Presentation Q1 2021, TeamSystem, 25.05.2021 (Original, in Auszügen), <a href="https://teamsystem.com/media/files/898_207_2021%2005%2025%20-%20INVESTORS%20PRESENTATION%20Q1%202021%20DEF.pdf">https://teamsystem.com/media/files/898_207_2021%2005%2025%20-%20INVESTORS%20PRESENTATION%20Q1%202021%20DEF.pdf</a></li>
+<li>Consolidated Financial Statements 2019 und 2020, TeamSystem Holding (Original, in Auszügen; Customer support service costs 1,651 / 5,842 / 3,944 Millionen Euro), <a href="https://www.teamsystem.com/media/files/1061_188_TS%20Consolidated%20Financial%20Statement%202019%20DEF.pdf">https://www.teamsystem.com/media/files/1061_188_TS%20Consolidated%20Financial%20Statement%202019%20DEF.pdf</a> und <a href="https://www.teamsystem.com/media/files/1062_204_2020--TSCONS--ENG--FASCICOLO%20COMPLETO.pdf">https://www.teamsystem.com/media/files/1062_204_2020--TSCONS--ENG--FASCICOLO%20COMPLETO.pdf</a></li>
+<li>Il 2019 di Fatture in Cloud: crescita del business e sostenibilità, LineaEDP, 22.01.2020 (Zusammenfassung, Firmenangaben), <a href="https://www.lineaedp.it/news/44860/il-2019-di-fatture-in-cloud-crescita-del-business-e-sostenibilita/">https://www.lineaedp.it/news/44860/il-2019-di-fatture-in-cloud-crescita-del-business-e-sostenibilita/</a></li>
+<li>eInvoicing in Italy, Europäische Kommission, abgerufen 29.12.2026 (Zusammenfassung; Pflicht, Ausnahme bis 65.000 Euro, Plattform), <a href="https://ec.europa.eu/digital-building-blocks/sites/display/DIGITAL/eInvoicing+in+Italy">https://ec.europa.eu/digital-building-blocks/sites/display/DIGITAL/eInvoicing+in+Italy</a></li>
+<li>FreshBooks Incident, Statusseite von FreshBooks, 17. bis 20.12.2026 (Original), <a href="https://status.freshbooks.com/history">https://status.freshbooks.com/history</a></li>
+<li>FreshBooks marks main security outage resolved on December 20, Forethreat, Dezember 2026 (Zusammenfassung; betroffene Bestandteile, Datenexport), <a href="https://forethreat.com/news/freshbooks-security-outage-dec-2026/">https://forethreat.com/news/freshbooks-security-outage-dec-2026/</a></li>
+<li>Umsatzsteuergesetz, Paragraf 14 Absatz 2 (Ausstellungsfrist sechs Monate; keine Steuerberatung), <a href="https://dejure.org/gesetze/UStG/14.html">https://dejure.org/gesetze/UStG/14.html</a></li>
+<li>Net New Customers Are the First Number AI Breaks, Jason Lemkin, SaaStr, 28.12.2026 (Zusammenfassung des Volltexts), <a href="https://www.saastr.com/net-new-customers-are-the-first-number-ai-breaks-hubspot-down-52-monday-down-86-cloudflare-up-110/">https://www.saastr.com/net-new-customers-are-the-first-number-ai-breaks-hubspot-down-52-monday-down-86-cloudflare-up-110/</a></li>
+<li>Norwest Surveyed 190 B2B Revenue Leaders, Jason Lemkin, SaaStr, 28.12.2026 (Zusammenfassung des Volltexts, Report selbst nicht gelesen), <a href="https://www.saastr.com/norwest-surveyed-190-b2b-revenue-leaders-inbound-fell-to-29-of-pipeline-the-typical-ae-hits-70-of-quota-and-low-win-rate-teams-need-8x-coverage/">https://www.saastr.com/norwest-surveyed-190-b2b-revenue-leaders-inbound-fell-to-29-of-pipeline-the-typical-ae-hits-70-of-quota-and-low-win-rate-teams-need-8x-coverage/</a></li>
+</ul>
+<p>Eigene Rechnungen: Neugeschäft 2019 zurückgerechnet aus den Werten für 2020 und den Veränderungsraten (14,2 / 0,62 gleich 22,9; 11,8 / 0,834 gleich 14,1; 10,3 / 1,009 gleich 10,2 Millionen Euro). Zweites Halbjahr Micro and New Business: 48,9 minus 19,9 gleich 29,0 (2019, angepasster Wert) gegen 68,0 minus 33,0 gleich 35,0 (2020), plus 21 Prozent. Das Plus von 146 Prozent bezieht sich auf den ursprünglich gemeldeten Wert von 50,1 Millionen für 2019. Wie viel des Rückgangs um 38 Prozent auf Corona und wie viel auf das Wellenquartal entfällt, weist TeamSystem nicht aus. Die Erwartung zweier Wellen in Deutschland und der Zeitpunkt schwacher Vergleichsquartale sind eigene Einschätzungen; die dreißig Betriebe je Kanzlei sind ein erfundenes Beispiel.</p>
+
+<h3>Konzept des Tages</h3>
+
+<p>Vorzieheffekt: Atif Mian und Amir Sufi, The Effects of Fiscal Stimulus: Evidence from the 2009 Cash for Clunkers Program, September 2010 (Original, in Auszügen), <a href="https://eml.berkeley.edu/~webfac/auerbach/mian.pdf;">https://eml.berkeley.edu/~webfac/auerbach/mian.pdf;</a> dazu Mark Hoekstra, Steven Puller und Jeremy West, Cash for Corollas: When Stimulus Reduces Spending, American Economic Journal: Applied Economics, 2017 (nur Zusammenfassung), <a href="https://doi.org/10.1257/app.20150172">https://doi.org/10.1257/app.20150172</a></p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis Donnerstag, den 31. Dezember, auf einer Seite festlegen, wie Pflichtkunden erkannt werden, das Neugeschäft ab Januar in Pflicht und Übriges trennen und mit Finanzen schriftlich vereinbaren, welche der beiden Zeilen später der Vergleichsmaßstab ist.</p>]]></description>
+      <itunes:summary>Italien hat die E-Rechnungspflicht 2019 erlebt, und die Finanzberichte von TeamSystem zeigen Quartal für Quartal, was danach mit Umsatz, Neugeschäft und Supportkosten geschah; dazu drei Tage Stillstand bei FreshBooks, halbierte Neukundenzahlen bei HubSpot und der Vorzieheffekt aus der Autoprämie.</itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-12-29</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-12-29.mp3" length="6912171" type="audio/mpeg"/>
+      <itunes:duration>00:14:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 28.12. - Wenn der Tariftipp Kunden kostet</title>
       <itunes:title>CRO Daily 28.12. - Wenn der Tariftipp Kunden kostet</itunes:title>
@@ -1623,29 +1661,6 @@
       <guid isPermaLink="false">cro-daily-2026-10-31</guid>
       <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-31.mp3" length="7544425" type="audio/mpeg"/>
       <itunes:duration>00:15:42</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>CRO Daily 30.10. - Der Käufer, den dein CRM nicht kennt</title>
-      <itunes:title>CRO Daily 30.10. - Der Käufer, den dein CRM nicht kennt</itunes:title>
-      <description><![CDATA[<p>Im Hauptstück geht es um Katarina Nordins These, dass der wichtigste Käufer oft nicht im CRM steht: Auslöser, Rollen im Kaufgremium und ein Programm bei Adyen, das in keiner Attribution sichtbar war. Das zweite Stück behandelt Kyle Poyars Anleitung für Partnerschaften mit B2B-Creatorn mit Preisstaffeln, Rechenbeispiel und Regeln für Einstieg und Verlängerung, übertragen auf ein Kanzleiprogramm. Im Radar stehen die Guidewire-Zahlen und ein t3n-Erfahrungsbericht über einen Agenten, der Aufträge anlegt.</p>
-
-<h3>Quellen</h3>
-<ul><li>Your Biggest Buyer Might Never Show Up in Your CRM, SaaSiest, 29.10.2026 (Bericht über einen Vortrag von Katarina Nordin, CMO Voyado; Zahlen und Beispiele Aussagen der Rednerin, nicht geprüft): <a href="https://saasiest.com/your-biggest-buyer-might-never-show-up-in-your-crm/">https://saasiest.com/your-biggest-buyer-might-never-show-up-in-your-crm/</a></li>
-<li>Riding the B2B creator wave, Kyle Poyar, Growth Unhinged, 28.10.2026 (bezahlte Partnerschaft mit beehiiv, Zahlen Selbstauskunft und Plattformangaben, englischsprachiger Markt): <a href="https://www.growthunhinged.com/p/riding-the-b2b-creator-wave">https://www.growthunhinged.com/p/riding-the-b2b-creator-wave</a></li>
-<li>5 Interesting Learnings from Guidewire at $1.24 Billion in ARR, Jason Lemkin, SaaStr, Feeddatum 29.10.2026 (Zusammenfassung von Quartalszahlen mit Schätzungen des Autors, nicht gegen Originale geprüft): <a href="https://www.saastr.com/5-interesting-learnings-from-guidewire-at-1-24-billion-in-arr-19-growth-its-lowest-churn-ever-and-10x-arr-for-a-25-year-old-system-of-record/">https://www.saastr.com/5-interesting-learnings-from-guidewire-at-1-24-billion-in-arr-19-growth-its-lowest-churn-ever-and-10x-arr-for-a-25-year-old-system-of-record/</a></li>
-<li>Blaupause: So haben wir in Alltagssprache einen KI-Agenten erstellt, t3n, 29.10.2026 (Eigenangaben, Regeln hinter Bezahlschranke): <a href="https://t3n.de/news/ki-agenten-erstellen-ohne-entwicklerteam-1770664/">https://t3n.de/news/ki-agenten-erstellen-ohne-entwicklerteam-1770664/</a></li>
-</ul>
-<h3>Konzept des Tages</h3>
-<p>Obviously Awesome, April Dunford: Positionierung beginnt bei den Best-Fit-Kunden. Aus Modellwissen, nicht aus einer heutigen Quelle.</p>
-
-<h3>Der eine Move</h3>
-<p>Frage die letzten zehn Neukunden bis Freitag, was sich in der Woche vor der Anmeldung verändert hat und wer außer ihnen mitentschieden hat, und halte Auslöser, Mitentscheider und Vor-Alternative wörtlich in einer Tabelle fest.</p>]]></description>
-      <itunes:summary>Warum der wichtigste Käufer oft nicht im CRM steht, wie B2B-Creator Reichweite verkaufen, und Obviously Awesome als Konzept.</itunes:summary>
-      <pubDate>Fri, 30 Oct 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">cro-daily-2026-10-30</guid>
-      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-30.mp3" length="7947632" type="audio/mpeg"/>
-      <itunes:duration>00:16:33</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
