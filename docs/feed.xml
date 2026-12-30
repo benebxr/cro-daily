@@ -12,8 +12,41 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 29 Dec 2026 13:23:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:42:52 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 30.12. - KI hilft den Neuen, bremst die Besten</title>
+      <itunes:title>CRO Daily 30.12. - KI hilft den Neuen, bremst die Besten</itunes:title>
+      <description><![CDATA[<p>Zwei große Feldstudien zeigen dasselbe Muster: KI-Vorschläge im Support machen neue und schwächere Leute deutlich besser, während bei den besten die Qualität sinkt, und beim Zufallsexperiment von Alibaba kamen die Kunden trotz besserer Bewertungen genauso oft mit demselben Anliegen zurück. Für ein SMB-Rechnungs-SaaS im Januar heißt das: Werkzeug und Zielzahlen nach Erfahrung trennen und die Wiederkehr nach drei Tagen neben die Antwortzeit stellen. Dazu die britische Pflicht Making Tax Digital, bei der zum Start erst rund ein Fünftel der Betroffenen angemeldet war, die Jahresbilanz von SaaStr mit 21 Agenten, der Stand der E-Rechnung in Polen und das Brookssche Gesetz.</p>
+
+<h3>Quellen</h3>
+
+<ul><li>Generative AI at Work, Erik Brynjolfsson, Danielle Li, Lindsey Raymond, Fassung vom 07.11.2024, später im Quarterly Journal of Economics erschienen (Original, in Auszügen; 5.172 Supportleute, plus 15 Prozent gelöste Fälle pro Stunde, schwächstes Fünftel plus 36 Prozent), <a href="https://arxiv.org/abs/2304.11771">https://arxiv.org/abs/2304.11771</a></li>
+<li>Generative AI in Action: Field Experimental Evidence from Alibaba&#x27;s Customer Service Operations, Xiao Ni, Yiwei Wang, Tianjun Feng, Lauren Xiaoyuan Lu, Yitong Wang, Congyi Zhou, Juli 2026 (Arbeitspapier, Original in Auszügen; Zufallsexperiment 23.01. bis 19.02.2024 mit 5.940 Personen), <a href="https://arxiv.org/abs/2603.29888">https://arxiv.org/abs/2603.29888</a></li>
+<li>Making Tax Digital for Income Tax, Edition 4, HMRC, 09.04.2026 (Zusammenfassung; über 170.000 Anmeldungen), <a href="https://www.gov.uk/government/publications/edition-4-ready-steady-file/edition-4-ready-steady-file">https://www.gov.uk/government/publications/edition-4-ready-steady-file/edition-4-ready-steady-file</a></li>
+<li>Act now: 864,000 sole traders and landlords face new tax rules in two months, HMRC, 05.02.2026 (Zusammenfassung), <a href="https://www.gov.uk/government/news/act-now-864000-sole-traders-and-landlords-face-new-tax-rules-in-two-months">https://www.gov.uk/government/news/act-now-864000-sole-traders-and-landlords-face-new-tax-rules-in-two-months</a></li>
+<li>436,000 sole traders and landlords make their tax digital, HMRC, 12.08.2026 (Zusammenfassung; über 570.000 Anmeldungen, Schonjahr, Anmeldung durch die Behörde ab September), <a href="https://www.gov.uk/government/news/436000-sole-traders-and-landlords-make-their-tax-digital">https://www.gov.uk/government/news/436000-sole-traders-and-landlords-make-their-tax-digital</a></li>
+<li>Xero H1 FY27, Halbjahr bis 30.09.2026, veröffentlicht 12.11.2026 (nur Folienauszug und Bericht, Original nicht gelesen), <a href="https://6ix.com/news/xero-investor-presentation-h1-fy27">https://6ix.com/news/xero-investor-presentation-h1-fy27</a> und <a href="https://uk.investing.com/news/stock-market-news/xero-h1-fy27-slides-upgraded-outlook-buyback-on-strong-growth-93CH-4975919">https://uk.investing.com/news/stock-market-news/xero-h1-fy27-slides-upgraded-outlook-buyback-on-strong-growth-93CH-4975919</a></li>
+<li>We Grew Revenue 60% This Year With 3 Humans and 21 Agents, Jason Lemkin, SaaStr, 29.12.2026 (Zusammenfassung des Volltexts, Eigenangaben), <a href="https://www.saastr.com/we-grew-revenue-60-this-year-with-3-humans-and-21-agents-what-worked-what-didnt-and-what-changed/">https://www.saastr.com/we-grew-revenue-60-this-year-with-3-humans-and-21-agents-what-worked-what-didnt-and-what-changed/</a></li>
+<li>KSeF: Stand und Neuerungen 2026 und 2027, Maciej Sikorski, Telepolis, 16.09.2026 (Zusammenfassung; 597.875.458 Rechnungen von 2.339.258 Ausstellern bis 18.08.2026), <a href="https://www.telepolis.pl/artykuly/ksef-jak-dziala-nowosci-2026-i-2027">https://www.telepolis.pl/artykuly/ksef-jak-dziala-nowosci-2026-i-2027</a></li>
+<li>Poland: Mandatory B2B e-invoicing, Avalara, abgerufen 30.12.2026 (Suchauszug; Stufen Februar und April 2026), <a href="https://www.avalara.com/us/en/vatlive/country-guides/europe/poland/poland-einvoices.html">https://www.avalara.com/us/en/vatlive/country-guides/europe/poland/poland-einvoices.html</a></li>
+</ul>
+<p>Eigene Rechnungen: 170.000 von 864.000 gleich rund 20 Prozent, 570.000 gleich rund 66 Prozent, 436.000 gleich rund 50 Prozent; unter den Anmeldungen können Freiwillige sein. Die Werte je Gruppe bei Alibaba beziehen sich auf den Zugang zum Werkzeug (Bewertung plus 0,81 beim schwächsten, minus 0,28 beim besten Fünftel, Skala 1 bis 5). Alle Teilnehmenden dort waren weniger als ein Jahr im Dienst; die Erklärung über das Wechseln zwischen Chats ist laut Autoren ein Indiz. Eigene Einschätzungen sind die drei Auslöser für die deutsche Nachfrage, der Verlauf im Januar und Februar, der Nutzen geprüfter Antworten ohne KI-Assistent und die Übertragung auf Rückfragen im Team.</p>
+
+<h3>Konzept des Tages</h3>
+
+<p>Brookssches Gesetz: Frederick P. Brooks, The Mythical Man-Month (Addison-Wesley, 1975): Zusätzliche Leute kosten zuerst Einarbeitung und Abstimmung, und zwar die Zeit der Erfahrenen; aus Modellwissen, Kernaussage über Sekundärquellen geprüft, <a href="https://en.wikipedia.org/wiki/Brooks%27s_law">https://en.wikipedia.org/wiki/Brooks%27s_law</a></p>
+
+<h3>Der eine Move</h3>
+
+<p>Bis Montag, den 4. Januar, den Support in zwei Gruppen aufteilen, den Neuen KI-Vorschläge oder geprüfte Antworten geben, den Besten freie Wahl und die seltensten Fälle, und beide ab dem ersten Tag daran messen, wie viele Kunden binnen drei Tagen mit derselben Frage wiederkommen.</p>]]></description>
+      <itunes:summary>Zwei große Feldstudien zeigen, dass KI-Vorschläge im Support neue Leute schnell besser machen und die besten schlechter; dazu die britische Steuerpflicht, bei der zum Start erst rund ein Fünftel angemeldet war, und das Brookssche Gesetz für Aushilfen im Januar.</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2026-12-30</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-12-30.mp3" length="7172528" type="audio/mpeg"/>
+      <itunes:duration>00:14:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 29.12. - Was nach der Pflichtwelle bleibt</title>
       <itunes:title>CRO Daily 29.12. - Was nach der Pflichtwelle bleibt</itunes:title>
@@ -1636,31 +1669,6 @@
       <guid isPermaLink="false">cro-daily-2026-11-01</guid>
       <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-11-01.mp3" length="7863522" type="audio/mpeg"/>
       <itunes:duration>00:16:22</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>CRO Daily 31.10. - Was der Jahresvertrag verdeckt</title>
-      <itunes:title>CRO Daily 31.10. - Was der Jahresvertrag verdeckt</itunes:title>
-      <description><![CDATA[<p>Jahresverträge verschieben nach Jason Lemkin vor allem den Zeitpunkt, an dem Churn sichtbar wird, und kosten Rabatt, Inkassoaufwand und Frühwarnsignale. Google meldet für die KI-Suche mehr Anfragen, aber geringere Monetarisierung, was für bezahlte Kanäle Preis- und Sichtbarkeitsfragen aufwirft. Das Konzept des Tages, The Mom Test, liefert die Fragetechnik, um Kunden zu Bindung und Zahlweise nach ihrem Verhalten statt nach Meinungen zu befragen.</p>
-
-<h3>Quellen</h3>
-
-<ul><li>Annual Contracts: Maybe Not All They Are Cracked Up To Be, Jason Lemkin, SaaStr, 30.10.2026 (Feeddatum), <a href="https://www.saastr.com/annual-contracts-maybe-not-all-they-are-cracked-up-to-be/">https://www.saastr.com/annual-contracts-maybe-not-all-they-are-cracked-up-to-be/</a> (Zusammenfassung des Volltexts; Zahlen von Benchmarkit, G2, HubSpot, Anthropic, Sierra, Harvey, Legora und MongoDB sind Angaben des Autors und nicht gegen Originale geprüft)</li>
-<li>KI-Suche drückt auf Werbeeinnahmen und Google will mit mehr Werbung gegensteuern, t3n, 30.10.2026, <a href="https://t3n.de/news/ki-suche-google-werbung-1770914/">https://t3n.de/news/ki-suche-google-werbung-1770914/</a> (Zusammenfassung des Artikels; Aussagen von Philipp Schindler wiedergegeben)</li>
-<li>The B2B Category the Markets &quot;Hate&quot; the Most Today: GTM, Jason Lemkin, SaaStr, 30.10.2026 (Feeddatum), <a href="https://www.saastr.com/the-b2b-category-the-markets-hate-the-most-today-gtm/">https://www.saastr.com/the-b2b-category-the-markets-hate-the-most-today-gtm/</a> (Zusammenfassung des Volltexts; Bewertungsmultiples und Finanzierungsangaben vom Autor, nicht nachgerechnet)</li>
-</ul>
-<h3>Konzept des Tages</h3>
-
-<p>The Mom Test, Rob Fitzpatrick (aus Modellwissen, nicht aus den Quellen des Tages): Fragen zu konkretem vergangenem Verhalten statt zu Meinungen über die Zukunft; Komplimente und Absichtserklärungen sind schlechte Daten, Zeit, Geld und Zusagen gute.</p>
-
-<h3>Der eine Move</h3>
-
-<p>Bis Freitag erste Verlängerungsquote und Nutzung der letzten neunzig Tage für Jahres-, Monats- und Rabattkunden nebeneinanderlegen und drei Kunden nach ihrer letzten bereuten Bindung fragen.</p>]]></description>
-      <itunes:summary>Warum Jahresverträge Churn verschieben statt senken, was die KI-Suche für bezahlte Kanäle bedeutet und warum Kundengespräche über Vergangenes ehrlicher sind als über Zukünftiges.</itunes:summary>
-      <pubDate>Sat, 31 Oct 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">cro-daily-2026-10-31</guid>
-      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-10-31.mp3" length="7544425" type="audio/mpeg"/>
-      <itunes:duration>00:15:42</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
