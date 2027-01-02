@@ -12,8 +12,40 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 01 Jan 2027 13:29:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:51:26 +0000</lastBuildDate>
     
+    <item>
+      <title>CRO Daily 02.01. - Warum niemand die Besten fragt</title>
+      <itunes:title>CRO Daily 02.01. - Warum niemand die Besten fragt</itunes:title>
+      <description><![CDATA[<p>Ein Feldexperiment mit 653 Verkäufern in einem Callcenter zeigt: Ein Arbeitsblatt mit Fragen an einen zugelosten Partner und ein gemeinsames Mittagessen heben den Umsatz pro Anruf um 24 Prozent, und rund 80 Prozent des Zuwachses bleiben über die folgenden zwanzig Wochen, während ein Wettbewerb mit Preisen nur vier Wochen lang wirkt. Für Support und Vertrieb in der ersten Arbeitswoche mit Versandpflicht folgt daraus ein fester Termin, bei dem gute Antworten weitergegeben werden. Dazu zwei Zufallsexperimente zu Empfehlungsprogrammen, zwei Radar-Meldungen und die Stärke schwacher Bindungen.</p>
+
+<h3>Quellen</h3>
+<ul><li>Workplace Knowledge Flows, Jason Sandvik, Richard Saouma, Nathan Seegert, Christopher Stanton, NBER Working Paper 26660, 01.2020, später Quarterly Journal of Economics 2020 (Arbeitspapier in großen Teilen gelesen), <a href="https://www.nber.org/system/files/working_papers/w26660/w26660.pdf">https://www.nber.org/system/files/working_papers/w26660/w26660.pdf</a></li>
+<li>Can Reward Uncertainty Encourage Social Referrals? Evidence from a Large-Scale Field Experiment, Andy Tao Li, Rodrigo Belo, Ting Li, Management Science, 11.2026 (nur Zusammenfassung), <a href="https://pubsonline.informs.org/doi/full/10.1287/mnsc.2024.05685">https://pubsonline.informs.org/doi/full/10.1287/mnsc.2024.05685</a></li>
+<li>Bericht zur selben Studie, Rotterdam School of Management, 2026, <a href="https://www.rsm.nl/discovery/2026/acceptable-social-referral-campaigns/">https://www.rsm.nl/discovery/2026/acceptable-social-referral-campaigns/</a></li>
+<li>Referral Programs for Platform Growth: Evidence from a Randomized Field Experiment, Rodrigo Belo, Ting Li, Arbeitspapier, 12.07.2019 (in Auszügen gelesen), <a href="https://conference.nber.org/conf_papers/f122731/f122731.pdf">https://conference.nber.org/conf_papers/f122731/f122731.pdf</a></li>
+<li>Social Referral Programs for Freemium Platforms, Rodrigo Belo, Ting Li, Management Science 68(12), 2022 (nur Zusammenfassung), <a href="https://econpapers.repec.org/RePEc:inm:ormnsc:v:68:y:2022:i:12:p:8933-8962">https://econpapers.repec.org/RePEc:inm:ormnsc:v:68:y:2022:i:12:p:8933-8962</a></li>
+<li>Lexware Office weiterempfehlen und Prämie sichern, Lexware Hilfeseite, Stand 12.11.2026, <a href="https://help.lexware.de/de-form/articles/548735-lexware-office-weiterempfehlen-und-pramie-sichern-kunden-werben-kunden">https://help.lexware.de/de-form/articles/548735-lexware-office-weiterempfehlen-und-pramie-sichern-kunden-werben-kunden</a></li>
+<li>Pakete und Preise, easybill, öffentliche Preisseite, abgerufen 02.01.2027, <a href="https://www.easybill.de/preise">https://www.easybill.de/preise</a></li>
+<li>Affiliate-Partnerprogramm, easybill, öffentliche Programmseite, abgerufen 02.01.2027, <a href="https://www.easybill.de/en/affiliate-partner-program/">https://www.easybill.de/en/affiliate-partner-program/</a></li>
+<li>Bericht zum BGH-Urteil vom 12.09.2013 (I ZR 208/12, Tell a Friend), IT-Recht Kanzlei, 06.11.2013 (Sekundärquelle, Urteil nicht im Original gelesen), <a href="https://www.it-recht-kanzlei.de/tell-a-friend-bgh.html">https://www.it-recht-kanzlei.de/tell-a-friend-bgh.html</a></li>
+<li>KI-Agenten handeln Autopreise herunter, t3n, 31.12.2026 (nach Wall Street Journal, Automobilwoche und Angaben von Caredge), <a href="https://t3n.de/news/ki-agenten-autokauf-preisverhandlung-1780287/">https://t3n.de/news/ki-agenten-autokauf-preisverhandlung-1780287/</a></li>
+<li>4 Things I Won&#x27;t Do With Vendors in 2027, Jason Lemkin, SaaStr, 01.01.2027 (Volltext), <a href="https://www.saastr.com/4-things-i-wont-do-with-vendors-in-2027-no-logins-no-annual-contracts-no-trust-until-you-prove-it-and-no-get-on-the-phone/">https://www.saastr.com/4-things-i-wont-do-with-vendors-in-2027-no-logins-no-annual-contracts-no-trust-until-you-prove-it-and-no-get-on-the-phone/</a></li>
+</ul>
+<p>Einordnung: Gezielte Paare aus stark und weniger erfahren, die Mischung von Support und Vertrieb, die Übertragung vom Verkauf auf den Support und die Frage nach einer Empfehlung direkt nach der ersten E-Rechnung sind eigene Folgerungen und wurden in den Quellen so nicht getestet. Im Experiment waren die Paare zugelost. Die Hinweise zum Recht ersetzen keine Beratung.</p>
+
+<h3>Konzept des Tages</h3>
+<p>Die Stärke schwacher Bindungen: Mark Granovetter, The Strength of Weak Ties, American Journal of Sociology, 1973 (aus Modellwissen); geprüft von Karthik Rajkumar, Guillaume Saint-Jacques, Iavor Bojinov, Erik Brynjolfsson, Sinan Aral, A causal test of the strength of weak ties, Science, 16.09.2022 (Zusammenfassung und Bericht des MIT), <a href="https://news.mit.edu/2022/weak-ties-linkedin-employment-0915">https://news.mit.edu/2022/weak-ties-linkedin-employment-0915</a></p>
+
+<h3>Der eine Move</h3>
+<p>Bis Freitag, den 8. Januar, alle in Support und Vertrieb in Paare aus stark und weniger erfahren einteilen, jedem Paar eine halbe Stunde mit drei Fragen auf Papier und einem Mittagessen geben, und die Blätter selbst lesen.</p>]]></description>
+      <itunes:summary>Ein Feldexperiment mit 653 Verkäufern zeigt, dass ein Arbeitsblatt und ein gemeinsames Mittagessen den Umsatz pro Anruf um 24 Prozent heben und der Effekt zwanzig Wochen hält; dazu zwei Experimente zu Empfehlungsprogrammen und die Stärke schwacher Bindungen.</itunes:summary>
+      <pubDate>Sat, 02 Jan 2027 04:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cro-daily-2027-01-02</guid>
+      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2027-01-02.mp3" length="7118569" type="audio/mpeg"/>
+      <itunes:duration>00:14:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>CRO Daily 01.01. - Was eine Entschuldigung kosten muss</title>
       <itunes:title>CRO Daily 01.01. - Was eine Entschuldigung kosten muss</itunes:title>
@@ -1649,33 +1681,6 @@
       <guid isPermaLink="false">cro-daily-2026-11-04</guid>
       <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-11-04.mp3" length="7694392" type="audio/mpeg"/>
       <itunes:duration>00:16:01</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>CRO Daily 03.11. - Wenn das Wachstum bremst</title>
-      <itunes:title>CRO Daily 03.11. - Wenn das Wachstum bremst</itunes:title>
-      <description><![CDATA[<p>Wenn das Wachstum bremst, greifen Revenue Teams laut Jason Lemkin zuerst nach dem Bestand, mit Preiserhöhungen, Tarifstreichungen und längeren Verträgen, die keinen neuen Kunden gewinnen und in der Retention zunächst gut aussehen. Im zweiten Stück geht es um Lemkins These, dass ungeprüftes Outbound Volumen am besten ein Agent als Prüfer kontrolliert, mit Selbstauskünften aus einem Beitrag mit Verkaufsinteresse. Das Konzept des Tages ist Rumelts Kernel aus Diagnose, leitender Politik und zusammenhängenden Handlungen.</p>
-
-<h3>Quellen</h3>
-
-<ul><li>When Growth Slows, Folks Start Wanting to Do the Crappy Things. Fight It., Jason Lemkin, SaaStr, Feeddatum 02.11.2026 (im Beitrag kein Datum), <a href="https://www.saastr.com/when-growth-slows-folks-start-wanting-to-do-the-crappy-things-fight-it/">https://www.saastr.com/when-growth-slows-folks-start-wanting-to-do-the-crappy-things-fight-it/</a> (Meinungsbeitrag, Zusammenfassung des Volltexts, keine echten Unternehmensdaten, Zahlen sind Rechenbeispiele; Übertragung auf kleine Kunden ist Eigeninterpretation)</li>
-<li>Why You Don&#x27;t Want Humans Doing Outbound Anymore, Jason Lemkin, SaaStr, Feeddatum 02.11.2026 (im Beitrag kein Datum), <a href="https://www.saastr.com/why-you-dont-want-humans-doing-outbound-anymore/">https://www.saastr.com/why-you-dont-want-humans-doing-outbound-anymore/</a> (Zusammenfassung des Volltexts; zugleich Werbung für SaaStr AI; alle Zahlen Selbstauskünfte, nicht geprüft)</li>
-<li>The Four Questions of AI, Tomasz Tunguz, 02.11.2026, <a href="https://tomtunguz.com/the-four-questions-of-ai/">https://tomtunguz.com/the-four-questions-of-ai/</a> (Zusammenfassung; Benchmark- und Kostenzahlen aus dem Beitrag, nicht nachgeprüft)</li>
-<li>How Figma&#x27;s PMs actually use AI every day, Ezra Mechaber im Gespräch mit Claire Vo, How I AI, Lenny&#x27;s Newsletter, 02.11.2026, <a href="https://www.lennysnewsletter.com/p/how-figmas-pms-actually-use-ai-every">https://www.lennysnewsletter.com/p/how-figmas-pms-actually-use-ai-every</a> (nur Seitenbeschreibung, Folge nicht gehört, keine Zahlen)</li>
-<li>Startup Ticker mit Cognigy, deutsche-startups.de, 02.11.2026, <a href="https://www.deutsche-startups.de/2026/11/02/taxgraph-cognigy-flow-partners-0to9-traivelling-drafted-ventures/">https://www.deutsche-startups.de/2026/11/02/taxgraph-cognigy-flow-partners-0to9-traivelling-drafted-ventures/</a> (nur Überschrift und Teaser, Details unklar)</li>
-</ul>
-<h3>Konzept des Tages</h3>
-
-<p>Good Strategy Bad Strategy von Richard Rumelt (2011), Kernel aus Diagnose, leitender Politik und zusammenhängenden Handlungen sowie nächste erreichbare Ziele (aus Modellwissen, nicht aus den Quellen des Tages).</p>
-
-<h3>Der eine Move</h3>
-
-<p>Bis Freitag jede geplante Preis-, Rabatt- und Vertragsmaßnahme für die Januarwelle auf einer Seite der Diagnose gegenüberstellen, als neue Kunden oder Bestand einordnen und für jede Bestandsmaßnahme Kohorte, Warnschwelle und Entscheider festlegen.</p>]]></description>
-      <itunes:summary>Warum Preiserhöhungen und Vertragsdruck bei nachlassendem Wachstum die Basis aufzehren, was Agenten im Outbound ändern und wie Rumelts Kernel eine Strategie von Wunschlisten trennt.</itunes:summary>
-      <pubDate>Tue, 03 Nov 2026 04:00:00 +0000</pubDate>
-      <guid isPermaLink="false">cro-daily-2026-11-03</guid>
-      <enclosure url="https://benebxr.github.io/cro-daily/episodes/2026-11-03.mp3" length="7412323" type="audio/mpeg"/>
-      <itunes:duration>00:15:26</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
